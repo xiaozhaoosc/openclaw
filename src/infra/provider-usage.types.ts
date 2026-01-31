@@ -23,6 +23,8 @@ export type UsageProviderId =
   | "google-gemini-cli"
   | "google-antigravity"
   | "minimax"
+  | "nvidia"
   | "openai-codex"
   | "xiaomi"
-  | "zai";
+  | "zai"
+  | "zhipu";

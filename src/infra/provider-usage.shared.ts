@@ -9,9 +9,11 @@ export const PROVIDER_LABELS: Record<UsageProviderId, string> = {
   "google-gemini-cli": "Gemini",
   "google-antigravity": "Antigravity",
   minimax: "MiniMax",
+  nvidia: "Nvidia",
   "openai-codex": "Codex",
   xiaomi: "Xiaomi",
   zai: "z.ai",
+  zhipu: "Zhipu AI",
 };
 
 export const usageProviders: UsageProviderId[] = [
@@ -20,9 +22,11 @@ export const usageProviders: UsageProviderId[] = [
   "google-gemini-cli",
   "google-antigravity",
   "minimax",
+  "nvidia",
   "openai-codex",
   "xiaomi",
   "zai",
+  "zhipu",
 ];
 
 export function resolveUsageProviderId(provider?: string | null): UsageProviderId | undefined {
