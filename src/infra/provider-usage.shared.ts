@@ -11,6 +11,8 @@ export const PROVIDER_LABELS: Record<UsageProviderId, string> = {
   minimax: "MiniMax",
   "openai-codex": "Codex",
   xiaomi: "Xiaomi",
+  nvidia: "Nvidia",
+  zhipu: "Zhipu AI",
   zai: "z.ai",
 };
 
@@ -22,6 +24,8 @@ export const usageProviders: UsageProviderId[] = [
   "minimax",
   "openai-codex",
   "xiaomi",
+  "nvidia",
+  "zhipu",
   "zai",
 ];
 

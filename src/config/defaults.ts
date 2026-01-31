@@ -23,6 +23,10 @@ const DEFAULT_MODEL_ALIASES: Readonly<Record<string, string>> = {
   // Google Gemini (3.x are preview ids in the catalog)
   gemini: "google/gemini-3-pro-preview",
   "gemini-flash": "google/gemini-3-flash-preview",
+
+  // Zhipu AI
+  glm: "zhipu/glm-4.7-flash",
+  "glm-flash": "zhipu/glm-4.7-flash",
 };
 
 const DEFAULT_MODEL_COST: ModelDefinitionConfig["cost"] = {
@@ -196,6 +200,34 @@ export function applyModelDefaults(cfg: MoltbotConfig): MoltbotConfig {
 
       if (!providerMutated) continue;
       nextProviders[providerId] = { ...provider, models: nextModels };
+      mutated = true;
+    }
+
+    // [NEW] Nvidia Default Base URL
+    const nvidiaProvider = nextProviders.nvidia;
+    if (
+      nvidiaProvider &&
+      !nvidiaProvider.baseUrl &&
+      Object.keys(nextProviders).includes("nvidia")
+    ) {
+      nextProviders.nvidia = {
+        ...nvidiaProvider,
+        baseUrl: "https://integrate.api.nvidia.com/v1",
+      };
+      mutated = true;
+    }
+
+    // [NEW] Zhipu Default Base URL
+    const zhipuProvider = nextProviders.zhipu;
+    if (
+      zhipuProvider &&
+      !zhipuProvider.baseUrl &&
+      Object.keys(nextProviders).includes("zhipu")
+    ) {
+      nextProviders.zhipu = {
+        ...zhipuProvider,
+        baseUrl: "https://open.bigmodel.cn/api/paas/v4",
+      };
       mutated = true;
     }
 

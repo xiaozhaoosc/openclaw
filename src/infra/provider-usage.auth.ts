@@ -231,6 +231,16 @@ export async function resolveProviderAuths(params: {
       if (apiKey) auths.push({ provider, token: apiKey });
       continue;
     }
+    if (provider === "nvidia") {
+      const apiKey = resolveEnvApiKey("nvidia")?.apiKey;
+      if (apiKey) auths.push({ provider, token: apiKey });
+      continue;
+    }
+    if (provider === "zhipu") {
+      const apiKey = resolveEnvApiKey("zhipu")?.apiKey;
+      if (apiKey) auths.push({ provider, token: apiKey });
+      continue;
+    }
 
     if (!oauthProviders.includes(provider)) continue;
     const auth = await resolveOAuthToken({
