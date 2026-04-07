@@ -1,0 +1,110 @@
+{
+    "meta": {
+        "lastTouchedVersion": "2026.1.29",
+        "lastTouchedAt": "2026-01-31T14:40:00.000Z"
+    },
+    "models": {
+        "providers": {
+            "zhipu": {
+                "baseUrl": "https://open.bigmodel.cn/api/paas/v4",
+                "apiKey": "f2649c2b4bef47b099bf63a63ce135e4.kpn7Es4gyg3dawQk",
+                "auth": "api-key",
+                "api": "openai-responses",
+                "models": [
+                    {
+                        "id": "glm-4.7-flash",
+                        "name": "glm-4.7-flash",
+                        "api": "openai-responses",
+                        "reasoning": false,
+                        "input": [],
+                        "cost": {
+                            "input": 0,
+                            "output": 0,
+                            "cacheRead": 0,
+                            "cacheWrite": 0
+                        },
+                        "contextWindow": 200000,
+                        "maxTokens": 8192,
+                        "compat": {}
+                    }
+                ]
+            },
+            "meta": {
+                "baseUrl": "https://integrate.api.nvidia.com/v1",
+                "apiKey": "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",
+                "auth": "api-key",
+                "api": "openai-responses",
+                "models": [
+                    {
+                        "id": "llama-3.3-70b-instruct",
+                        "name": "Llama 3.3 70B",
+                        "api": "openai-responses",
+                        "reasoning": false,
+                        "input": [
+                            "text"
+                        ],
+                        "cost": {
+                            "input": 0,
+                            "output": 0,
+                            "cacheRead": 0,
+                            "cacheWrite": 0
+                        },
+                        "contextWindow": 128000,
+                        "maxTokens": 4096,
+                        "compat": {}
+                    }
+                ]
+            }
+        }
+    },
+    "agents": {
+        "defaults": {
+            "model": {
+                "primary": "meta/llama-3.3-70b-instruct",
+                "fallbacks": [
+                    "zhipu/glm-4.7-flash"
+                ]
+            },
+            "workspace": "/home/node/.openclaw/workspace",
+            "maxConcurrent": 4,
+            "subagents": {
+                "maxConcurrent": 8
+            }
+        }
+    },
+    "messages": {
+        "ackReactionScope": "group-mentions"
+    },
+    "commands": {
+        "native": "auto",
+        "nativeSkills": "auto"
+    },
+    "channels": {
+        "telegram": {
+            "enabled": true,
+            "dmPolicy": "pairing",
+            "botToken": "713946208:AAGS2h1IU_xhRxCmvX5DUr8RVjq8Gd3C77g",
+            "groupPolicy": "allowlist",
+            "streamMode": "partial"
+        }
+    },
+    "gateway": {
+        "port": 18789,
+        "mode": "local",
+        "bind": "lan",
+        "controlUi": {
+            "dangerouslyDisableDeviceAuth": true
+        },
+        "auth": {
+            "mode": "token",
+            "token": "83ffcf1b08b0e8dc0cbed872970ad40aa4e6651589b7574a5508ffcc57e7429e"
+        }
+    },
+    "plugins": {
+        "entries": {
+            "telegram": {
+                "enabled": true
+            }
+        }
+    }
+}

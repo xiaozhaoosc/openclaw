@@ -1,0 +1,53 @@
+{
+    "meta": {
+        "lastTouchedVersion": "2026.1.29"
+    },
+    "models": {
+        "providers": {
+            "zhipu": {
+                "baseUrl": "https://open.bigmodel.cn/api/paas/v4",
+                "apiKey": "${ZHIPU_API_KEY}",
+                "models": [
+                    {
+                        "id": "glm-4.7-flash",
+                        "name": "GLM-4.7 Flash"
+                    }
+                ]
+            },
+            "nvidia": {
+                "baseUrl": "https://integrate.api.nvidia.com/v1",
+                "apiKey": "${NVIDIA_API_KEY}",
+                "models": [
+                    {
+                        "id": "meta/llama-3.3-70b-instruct",
+                        "name": "Llama 3.3 70B"
+                    }
+                ]
+            }
+        }
+    },
+    "channels": {
+        "telegram": {
+            "enabled": true,
+            "botToken": "713946208:AAGS2h1IU_xhRxCmvX5DUr8RVjq8Gd3C77g",
+            "dmPolicy": "pairing"
+        }
+    },
+    "agents": {
+        "defaults": {
+            "model": {
+                "primary": "zhipu/glm-4.7-flash"
+            },
+            "workspace": "/home/node/.openclaw/workspace"
+        }
+    },
+    "gateway": {
+        "port": 18789,
+        "mode": "local",
+        "bind": "loopback",
+        "auth": {
+            "mode": "token",
+            "token": "ab62c72f1fc4e141d8d9fec097cf951ce56aff199f6dc860"
+        }
+    }
+}

@@ -1,0 +1,56 @@
+{
+  "providers": {
+    "zhipu": {
+      "baseUrl": "https://open.bigmodel.cn/api/paas/v4",
+      "apiKey": "f2649c2b4bef47b099bf63a63ce135e4.kpn7Es4gyg3dawQk",
+      "auth": "api-key",
+      "api": "openai-responses",
+      "models": [
+        {
+          "id": "glm-4.7-flash",
+          "name": "GLM-4.7 Flash",
+          "api": "openai-responses",
+          "reasoning": false,
+          "input": [
+            "text"
+          ],
+          "cost": {
+            "input": 0,
+            "output": 0,
+            "cacheRead": 0,
+            "cacheWrite": 0
+          },
+          "contextWindow": 200000,
+          "maxTokens": 8192,
+          "compat": {}
+        }
+      ]
+    },
+    "meta": {
+      "baseUrl": "https://integrate.api.nvidia.com/v1",
+      "apiKey": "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",
+      "auth": "api-key",
+      "api": "openai-completions",
+      "models": [
+        {
+          "id": "meta/llama-3.3-70b-instruct",
+          "name": "Llama 3.3 70B",
+          "api": "openai-completions",
+          "reasoning": false,
+          "input": [
+            "text"
+          ],
+          "cost": {
+            "input": 0,
+            "output": 0,
+            "cacheRead": 0,
+            "cacheWrite": 0
+          },
+          "contextWindow": 128000,
+          "maxTokens": 4096,
+          "compat": {}
+        }
+      ]
+    }
+  }
+}

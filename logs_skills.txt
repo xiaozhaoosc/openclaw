@@ -1,0 +1,397 @@
+﻿[90m2026-01-31T10:45:12.664Z[39m [35m[canvas][39m [36mhost mounted at http://0.0.0.0:18789/__openclaw__/canvas/ (root /home/node/.openclaw/canvas)[39m
+[90m2026-01-31T10:45:12.743Z[39m [36m[heartbeat][39m [36mstarted[39m
+[90m2026-01-31T10:45:12.763Z[39m [36m[gateway][39m [36magent model: anthropic/claude-opus-4-5[39m
+[90m2026-01-31T10:45:12.767Z[39m [36m[gateway][39m [36mlistening on ws://0.0.0.0:18789 (PID 7)[39m
+[90m2026-01-31T10:45:12.779Z[39m [36m[gateway][39m [36mlog file: /tmp/openclaw/openclaw-2026-01-31.log[39m
+[90m2026-01-31T10:45:12.793Z[39m [35m[browser/service][39m [36mBrowser control service ready (profiles=2)[39m
+docker : [90m2026-01-31T10:50:19.795Z[39m [36m[ws][39m [
+33mclosed before connect conn=ab87be27-5bd4-4957-b3f7-4cf7992
+a9983 remote=172.20.0.1 fwd=n/a origin=http://127.0.0.1:18789
+ host=127.0.0.1:18789 ua=Mozilla/5.0 (Windows NT 10.0; Win64;
+ x64) AppleWebKit/537.36 (KHTML, like Gecko) Chrome/143.0.0.0
+ Safari/537.36 code=1008 reason=pairing required[39m
+所在位置 行:1 字符: 1
++ docker logs openclaw-openclaw-gateway-1 2>&1 | Out-File -En
+coding utf ...
++ ~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~
+    + CategoryInfo          : NotSpecified: ([90m2026-01-31 
+   ...g required[39m:String) [], RemoteException
+    + FullyQualifiedErrorId : NativeCommandError
+ 
+[90m2026-01-31T10:50:20.609Z[39m [36m[ws][39m [33mclosed
+ before connect conn=b76bf480-21b2-4d37-86c6-4e44d86cfb13 rem
+ote=172.20.0.1 fwd=n/a origin=http://127.0.0.1:18789 host=127
+.0.0.1:18789 ua=Mozilla/5.0 (Windows NT 10.0; Win64; x64) App
+leWebKit/537.36 (KHTML, like Gecko) Chrome/143.0.0.0 Safari/5
+37.36 code=1008 reason=pairing required[39m
+[90m2026-01-31T10:50:21.996Z[39m [36m[ws][39m [33mclosed
+ before connect conn=8ca4cc37-3992-4e98-b636-a4e1d936943f rem
+ote=172.20.0.1 fwd=n/a origin=http://127.0.0.1:18789 host=127
+.0.0.1:18789 ua=Mozilla/5.0 (Windows NT 10.0; Win64; x64) App
+leWebKit/537.36 (KHTML, like Gecko) Chrome/143.0.0.0 Safari/5
+37.36 code=1008 reason=pairing required[39m
+[90m2026-01-31T10:50:24.324Z[39m [36m[ws][39m [33mclosed
+ before connect conn=3899851f-a19f-44f2-acc7-940219b756b2 rem
+ote=172.20.0.1 fwd=n/a origin=http://127.0.0.1:18789 host=127
+.0.0.1:18789 ua=Mozilla/5.0 (Windows NT 10.0; Win64; x64) App
+leWebKit/537.36 (KHTML, like Gecko) Chrome/143.0.0.0 Safari/5
+37.36 code=1008 reason=pairing required[39m
+[90m2026-01-31T10:50:28.272Z[39m [36m[ws][39m [33mclosed
+ before connect conn=3d9082f7-b8f6-4011-9ae5-407254d2d4b8 rem
+ote=172.20.0.1 fwd=n/a origin=http://127.0.0.1:18789 host=127
+.0.0.1:18789 ua=Mozilla/5.0 (Windows NT 10.0; Win64; x64) App
+leWebKit/537.36 (KHTML, like Gecko) Chrome/143.0.0.0 Safari/5
+37.36 code=1008 reason=pairing required[39m
+[90m2026-01-31T10:50:28.435Z[39m [36m[ws][39m [33mclosed
+ before connect conn=10850cfe-b9b7-4444-aaa7-b6bcd98ba155 rem
+ote=172.20.0.1 fwd=n/a origin=http://127.0.0.1:18789 host=127
+.0.0.1:18789 ua=Mozilla/5.0 (Windows NT 10.0; Win64; x64) App
+leWebKit/537.36 (KHTML, like Gecko) Chrome/143.0.0.0 Safari/5
+37.36 code=1008 reason=pairing required[39m
+[90m2026-01-31T10:50:29.259Z[39m [36m[ws][39m [33mclosed
+ before connect conn=b36e59bd-ab7f-4911-99c0-fd0f3edf87a7 rem
+ote=172.20.0.1 fwd=n/a origin=http://127.0.0.1:18789 host=127
+.0.0.1:18789 ua=Mozilla/5.0 (Windows NT 10.0; Win64; x64) App
+leWebKit/537.36 (KHTML, like Gecko) Chrome/143.0.0.0 Safari/5
+37.36 code=1008 reason=pairing required[39m
+[90m2026-01-31T10:50:30.316Z[39m [36m[ws][39m [33mclosed
+ before connect conn=6edb02e5-462d-470a-86ca-917142c4c6ce rem
+ote=172.20.0.1 fwd=n/a origin=http://127.0.0.1:18789 host=127
+.0.0.1:18789 ua=Mozilla/5.0 (Windows NT 10.0; Win64; x64) App
+leWebKit/537.36 (KHTML, like Gecko) Chrome/143.0.0.0 Safari/5
+37.36 code=1008 reason=pairing required[39m
+[90m2026-01-31T10:50:31.139Z[39m [36m[ws][39m [33mclosed
+ before connect conn=a679fefa-ac19-4fb5-b32e-66ac306fb3be rem
+ote=172.20.0.1 fwd=n/a origin=http://127.0.0.1:18789 host=127
+.0.0.1:18789 ua=Mozilla/5.0 (Windows NT 10.0; Win64; x64) App
+leWebKit/537.36 (KHTML, like Gecko) Chrome/143.0.0.0 Safari/5
+37.36 code=1008 reason=pairing required[39m
+[90m2026-01-31T10:50:33.384Z[39m [36m[ws][39m [33mclosed
+ before connect conn=68043082-98c6-4296-88f0-78b4af58f458 rem
+ote=172.20.0.1 fwd=n/a origin=http://127.0.0.1:18789 host=127
+.0.0.1:18789 ua=Mozilla/5.0 (Windows NT 10.0; Win64; x64) App
+leWebKit/537.36 (KHTML, like Gecko) Chrome/143.0.0.0 Safari/5
+37.36 code=1008 reason=pairing required[39m
+[90m2026-01-31T10:50:36.404Z[39m [36m[ws][39m [33mclosed
+ before connect conn=ea494182-cb4d-43f8-9c61-81965e175662 rem
+ote=172.20.0.1 fwd=n/a origin=http://127.0.0.1:18789 host=127
+.0.0.1:18789 ua=Mozilla/5.0 (Windows NT 10.0; Win64; x64) App
+leWebKit/537.36 (KHTML, like Gecko) Chrome/143.0.0.0 Safari/5
+37.36 code=1008 reason=pairing required[39m
+[90m2026-01-31T10:50:40.379Z[39m [36m[ws][39m [33mclosed
+ before connect conn=f6fd43bc-b963-4003-86e5-77d68aeee68c rem
+ote=172.20.0.1 fwd=n/a origin=http://127.0.0.1:18789 host=127
+.0.0.1:18789 ua=Mozilla/5.0 (Windows NT 10.0; Win64; x64) App
+leWebKit/537.36 (KHTML, like Gecko) Chrome/143.0.0.0 Safari/5
+37.36 code=1008 reason=pairing required[39m
+[90m2026-01-31T10:50:47.090Z[39m [36m[ws][39m [33mclosed
+ before connect conn=aefd7556-727a-4ad2-8046-fa1e16928877 rem
+ote=172.20.0.1 fwd=n/a origin=http://127.0.0.1:18789 host=127
+.0.0.1:18789 ua=Mozilla/5.0 (Windows NT 10.0; Win64; x64) App
+leWebKit/537.36 (KHTML, like Gecko) Chrome/143.0.0.0 Safari/5
+37.36 code=1008 reason=pairing required[39m
+[90m2026-01-31T10:50:58.476Z[39m [36m[ws][39m [33mclosed
+ before connect conn=488a8463-bfc6-4260-a3ce-ecc5d8f11cea rem
+ote=172.20.0.1 fwd=n/a origin=http://127.0.0.1:18789 host=127
+.0.0.1:18789 ua=Mozilla/5.0 (Windows NT 10.0; Win64; x64) App
+leWebKit/537.36 (KHTML, like Gecko) Chrome/143.0.0.0 Safari/5
+37.36 code=1008 reason=pairing required[39m
+[90m2026-01-31T10:51:14.397Z[39m [36m[ws][39m [33mclosed
+ before connect conn=8e28e059-c6ab-45d2-8dd9-4e7e1b77e0f2 rem
+ote=172.20.0.1 fwd=n/a origin=http://127.0.0.1:18789 host=127
+.0.0.1:18789 ua=Mozilla/5.0 (Windows NT 10.0; Win64; x64) App
+leWebKit/537.36 (KHTML, like Gecko) Chrome/143.0.0.0 Safari/5
+37.36 code=1008 reason=pairing required[39m
+[90m2026-01-31T10:51:30.379Z[39m [36m[ws][39m [33mclosed
+ before connect conn=02829f4f-1a51-4f6b-996f-42a14c213501 rem
+ote=172.20.0.1 fwd=n/a origin=http://127.0.0.1:18789 host=127
+.0.0.1:18789 ua=Mozilla/5.0 (Windows NT 10.0; Win64; x64) App
+leWebKit/537.36 (KHTML, like Gecko) Chrome/143.0.0.0 Safari/5
+37.36 code=1008 reason=pairing required[39m
+[90m2026-01-31T10:51:46.382Z[39m [36m[ws][39m [33mclosed
+ before connect conn=43c0a566-9ec9-44f6-808f-0061a036445f rem
+ote=172.20.0.1 fwd=n/a origin=http://127.0.0.1:18789 host=127
+.0.0.1:18789 ua=Mozilla/5.0 (Windows NT 10.0; Win64; x64) App
+leWebKit/537.36 (KHTML, like Gecko) Chrome/143.0.0.0 Safari/5
+37.36 code=1008 reason=pairing required[39m
+[90m2026-01-31T10:52:02.387Z[39m [36m[ws][39m [33mclosed
+ before connect conn=013f4772-9ac0-42dd-8987-cbc176aeb124 rem
+ote=172.20.0.1 fwd=n/a origin=http://127.0.0.1:18789 host=127
+.0.0.1:18789 ua=Mozilla/5.0 (Windows NT 10.0; Win64; x64) App
+leWebKit/537.36 (KHTML, like Gecko) Chrome/143.0.0.0 Safari/5
+37.36 code=1008 reason=pairing required[39m
+[90m2026-01-31T10:52:18.398Z[39m [36m[ws][39m [33mclosed
+ before connect conn=0485400f-a230-40ad-950a-8c2b87bd8f92 rem
+ote=172.20.0.1 fwd=n/a origin=http://127.0.0.1:18789 host=127
+.0.0.1:18789 ua=Mozilla/5.0 (Windows NT 10.0; Win64; x64) App
+leWebKit/537.36 (KHTML, like Gecko) Chrome/143.0.0.0 Safari/5
+37.36 code=1008 reason=pairing required[39m
+[90m2026-01-31T10:52:34.390Z[39m [36m[ws][39m [33mclosed
+ before connect conn=c2d062b6-0949-43a0-831d-7fece8fc3360 rem
+ote=172.20.0.1 fwd=n/a origin=http://127.0.0.1:18789 host=127
+.0.0.1:18789 ua=Mozilla/5.0 (Windows NT 10.0; Win64; x64) App
+leWebKit/537.36 (KHTML, like Gecko) Chrome/143.0.0.0 Safari/5
+37.36 code=1008 reason=pairing required[39m
+[90m2026-01-31T10:52:50.384Z[39m [36m[ws][39m [33mclosed
+ before connect conn=7614f5c9-c216-4430-a7ce-825575946d0b rem
+ote=172.20.0.1 fwd=n/a origin=http://127.0.0.1:18789 host=127
+.0.0.1:18789 ua=Mozilla/5.0 (Windows NT 10.0; Win64; x64) App
+leWebKit/537.36 (KHTML, like Gecko) Chrome/143.0.0.0 Safari/5
+37.36 code=1008 reason=pairing required[39m
+[90m2026-01-31T10:53:06.399Z[39m [36m[ws][39m [33mclosed
+ before connect conn=c9a561b8-a143-4ecf-86d7-1ba892106b5f rem
+ote=172.20.0.1 fwd=n/a origin=http://127.0.0.1:18789 host=127
+.0.0.1:18789 ua=Mozilla/5.0 (Windows NT 10.0; Win64; x64) App
+leWebKit/537.36 (KHTML, like Gecko) Chrome/143.0.0.0 Safari/5
+37.36 code=1008 reason=pairing required[39m
+[90m2026-01-31T10:53:22.395Z[39m [36m[ws][39m [33mclosed
+ before connect conn=b8749c74-0e93-4e7a-96fa-6542fb91c52b rem
+ote=172.20.0.1 fwd=n/a origin=http://127.0.0.1:18789 host=127
+.0.0.1:18789 ua=Mozilla/5.0 (Windows NT 10.0; Win64; x64) App
+leWebKit/537.36 (KHTML, like Gecko) Chrome/143.0.0.0 Safari/5
+37.36 code=1008 reason=pairing required[39m
+[90m2026-01-31T10:53:38.381Z[39m [36m[ws][39m [33mclosed
+ before connect conn=0ffb54a9-f65e-4054-8f03-f52eacee80f4 rem
+ote=172.20.0.1 fwd=n/a origin=http://127.0.0.1:18789 host=127
+.0.0.1:18789 ua=Mozilla/5.0 (Windows NT 10.0; Win64; x64) App
+leWebKit/537.36 (KHTML, like Gecko) Chrome/143.0.0.0 Safari/5
+37.36 code=1008 reason=pairing required[39m
+[90m2026-01-31T10:53:54.380Z[39m [36m[ws][39m [33mclosed
+ before connect conn=be73598d-c572-478c-b05e-c3455f756783 rem
+ote=172.20.0.1 fwd=n/a origin=http://127.0.0.1:18789 host=127
+.0.0.1:18789 ua=Mozilla/5.0 (Windows NT 10.0; Win64; x64) App
+leWebKit/537.36 (KHTML, like Gecko) Chrome/143.0.0.0 Safari/5
+37.36 code=1008 reason=pairing required[39m
+[90m2026-01-31T10:54:30.813Z[39m [36m[gateway][39m [36msignal SIGTERM received[39m
+[90m2026-01-31T10:54:10.379Z[39m [36m[ws][39m [33mclosed
+ before connect conn=48457277-64f3-42cf-8986-ff58ef15fea4 rem
+ote=172.20.0.1 fwd=n/a origin=http://127.0.0.1:18789 host=127
+.0.0.1:18789 ua=Mozilla/5.0 (Windows NT 10.0; Win64; x64) App
+leWebKit/537.36 (KHTML, like Gecko) Chrome/143.0.0.0 Safari/5
+37.36 code=1008 reason=pairing required[39m
+2026-01-31T10:54:26.404Z Invalid config at /home/node/.opencl
+aw/openclaw.json:\n- channels.telegram: Unrecognized key: "to
+ken"
+2026-01-31T10:54:26.421Z Invalid config at /home/node/.opencl
+aw/openclaw.json:\n- channels.telegram: Unrecognized key: "to
+ken"
+[90m2026-01-31T10:54:30.817Z[39m [36m[gateway][39m [36mreceived SIGTERM; shutting down[39m
+[90m2026-01-31T10:54:30.829Z[39m [34m[gmail-watcher][39m [36mgmail watcher stopped[39m
+[90m2026-01-31T10:54:26.434Z[39m [36m[ws][39m [33mclosed
+ before connect conn=ef3aec4d-0ec5-4fc5-888f-e368ad37eeae rem
+ote=172.20.0.1 fwd=n/a origin=http://127.0.0.1:18789 host=127
+.0.0.1:18789 ua=Mozilla/5.0 (Windows NT 10.0; Win64; x64) App
+leWebKit/537.36 (KHTML, like Gecko) Chrome/143.0.0.0 Safari/5
+37.36 code=1008 reason=pairing required[39m
+Invalid config at /home/node/.openclaw/openclaw.json:\n- chan
+nels.telegram: Unrecognized key: "token"
+Config invalid
+File: ~/.openclaw/openclaw.json
+Problem:
+  - channels.telegram: Unrecognized key: "token"
+
+Run: openclaw doctor --fix
+Invalid config at /home/node/.openclaw/openclaw.json:\n- chan
+nels.telegram: Unrecognized key: "token"
+Config invalid
+File: ~/.openclaw/openclaw.json
+Problem:
+  - channels.telegram: Unrecognized key: "token"
+
+Run: openclaw doctor --fix
+Invalid config at /home/node/.openclaw/openclaw.json:\n- chan
+nels.telegram: Unrecognized key: "token"
+Config invalid
+File: ~/.openclaw/openclaw.json
+Problem:
+  - channels.telegram: Unrecognized key: "token"
+
+Run: openclaw doctor --fix
+Invalid config at /home/node/.openclaw/openclaw.json:\n- chan
+nels.telegram: Unrecognized key: "token"
+Config invalid
+File: ~/.openclaw/openclaw.json
+Problem:
+  - channels.telegram: Unrecognized key: "token"
+
+Run: openclaw doctor --fix
+Invalid config at /home/node/.openclaw/openclaw.json:\n- chan
+nels.telegram: Unrecognized key: "token"
+Config invalid
+File: ~/.openclaw/openclaw.json
+Problem:
+  - channels.telegram: Unrecognized key: "token"
+
+Run: openclaw doctor --fix
+Invalid config at /home/node/.openclaw/openclaw.json:\n- chan
+nels.telegram: Unrecognized key: "token"
+Config invalid
+File: ~/.openclaw/openclaw.json
+Problem:
+  - channels.telegram: Unrecognized key: "token"
+
+Run: openclaw doctor --fix
+Invalid config at /home/node/.openclaw/openclaw.json:\n- chan
+nels.telegram: Unrecognized key: "token"
+Config invalid
+File: ~/.openclaw/openclaw.json
+Problem:
+  - channels.telegram: Unrecognized key: "token"
+
+Run: openclaw doctor --fix
+Invalid config at /home/node/.openclaw/openclaw.json:\n- chan
+nels.telegram: Unrecognized key: "token"
+Config invalid
+File: ~/.openclaw/openclaw.json
+Problem:
+  - channels.telegram: Unrecognized key: "token"
+
+Run: openclaw doctor --fix
+鈹?鈼? Config 鈹€鈹€鈹€鈹€鈹€鈹€鈹€鈹€鈹€鈹€鈹€鈹€鈹€鈹€鈹€鈹€鈹€鈹€鈹€鈹€鈹€鈹€鈹€鈹€鈹€鈹€鈹€鈹€鈹€鈹€鈹€鈹€鈹€鈹€鈹€鈹€鈹€鈹€鈹€鈹€鈹€鈹€鈹€鈹€鈹€鈹€鈹€鈹€鈹€鈹€鈹€鈺?鈹?                                                           鈹?鈹? Config invalid; doctor will run with best-effort config.  鈹?鈹?                                                           鈹?鈹溾攢鈹€鈹€鈹€鈹€鈹€鈹€鈹€鈹€鈹€鈹€鈹€鈹€鈹€鈹€鈹€鈹€鈹€鈹€鈹€鈹€鈹€鈹€鈹€鈹€鈹€鈹€鈹€鈹€鈹€鈹€鈹€鈹€鈹€鈹€鈹€鈹€鈹€鈹€鈹€鈹€鈹€鈹€鈹€鈹€鈹€鈹€鈹€鈹€鈹€鈹€鈹€鈹€鈹€鈹€鈹€鈹€鈹€鈹€鈹€鈺?鈹?鈼? Doctor changes 鈹€鈹€鈹€鈹€鈹€鈹€鈹€鈹€鈹€鈹€鈹€鈹€鈹€鈹€鈹€鈹€鈹€鈹€鈹€鈹€鈹€鈹€鈹€鈹€鈺?鈹?                                        鈹?鈹? Telegram configured, not enabled yet.  鈹?鈹?                                        鈹?鈹溾攢鈹€鈹€鈹€鈹€鈹€鈹€鈹€鈹€鈹€鈹€鈹€鈹€鈹€鈹€鈹€鈹€鈹€鈹€鈹€鈹€鈹€鈹€鈹€鈹€鈹€鈹€鈹€鈹€鈹€鈹€鈹€鈹€鈹€鈹€鈹€鈹€鈹€鈹€鈹€鈹€鈺?鈹?鈼? Unknown config keys 鈹€鈹€鈹€鈹€鈹€鈹€鈹€鈺?鈹?                            鈹?鈹? - channels.telegram.token  鈹?鈹?                            鈹?鈹溾攢鈹€鈹€鈹€鈹€鈹€鈹€鈹€鈹€鈹€鈹€鈹€鈹€鈹€鈹€鈹€鈹€鈹€鈹€鈹€鈹€鈹€鈹€鈹€鈹€鈹€鈹€鈹€鈹€鈺?鈹?鈼? Doctor 鈹€鈹€鈹€鈹€鈹€鈹€鈹€鈹€鈹€鈹€鈹€鈹€鈹€鈹€鈹€鈹€鈹€鈹€鈹€鈹€鈹€鈹€鈹€鈹€鈹€鈹€鈹€鈹€鈹€鈹€鈹€鈹€鈹€鈹€鈹€鈹€鈹€鈹€鈹€鈹€鈹€鈹€鈹€鈹€鈹€鈹€鈺?鈹?                                                      鈹?鈹? Run "openclaw doctor --fix" to apply these changes.  鈹?鈹? Run "openclaw doctor --fix" to remove these keys.    鈹?鈹?                                                      鈹?鈹溾攢鈹€鈹€鈹€鈹€鈹€鈹€鈹€鈹€鈹€鈹€鈹€鈹€鈹€鈹€鈹€鈹€鈹€鈹€鈹€鈹€鈹€鈹€鈹€鈹€鈹€鈹€鈹€鈹€鈹€鈹€鈹€鈹€鈹€鈹€鈹€鈹€鈹€鈹€鈹€鈹€鈹€鈹€鈹€鈹€鈹€鈹€鈹€鈹€鈹€鈹€鈹€鈹€鈹€鈹€鈺?鈹?鈼? Config 鈹€鈹€鈹€鈹€鈹€鈹€鈹€鈹€鈹€鈹€鈹€鈹€鈹€鈹€鈹€鈹€鈹€鈹€鈹€鈹€鈹€鈹€鈹€鈹€鈹€鈹€鈹€鈹€鈹€鈹€鈹€鈹€鈹€鈹€鈹€鈹€鈹€鈹€鈹€鈹€鈹€鈹€鈹€鈹€鈹€鈹€鈹€鈹€鈹€鈹€鈹€鈺?鈹?                                                           鈹?鈹? Config invalid; doctor will run with best-effort config.  鈹?鈹?                                                           鈹?鈹溾攢鈹€鈹€鈹€鈹€鈹€鈹€鈹€鈹€鈹€鈹€鈹€鈹€鈹€鈹€鈹€鈹€鈹€鈹€鈹€鈹€鈹€鈹€鈹€鈹€鈹€鈹€鈹€鈹€鈹€鈹€鈹€鈹€鈹€鈹€鈹€鈹€鈹€鈹€鈹€鈹€鈹€鈹€鈹€鈹€鈹€鈹€鈹€鈹€鈹€鈹€鈹€鈹€鈹€鈹€鈹€鈹€鈹€鈹€鈹€鈺?鈹?鈼? Doctor changes 鈹€鈹€鈹€鈹€鈹€鈹€鈹€鈹€鈹€鈹€鈹€鈹€鈹€鈹€鈹€鈹€鈹€鈹€鈹€鈹€鈹€鈹€鈹€鈹€鈺?鈹?                                        鈹?鈹? Telegram configured, not enabled yet.  鈹?鈹?                                        鈹?鈹溾攢鈹€鈹€鈹€鈹€鈹€鈹€鈹€鈹€鈹€鈹€鈹€鈹€鈹€鈹€鈹€鈹€鈹€鈹€鈹€鈹€鈹€鈹€鈹€鈹€鈹€鈹€鈹€鈹€鈹€鈹€鈹€鈹€鈹€鈹€鈹€鈹€鈹€鈹€鈹€鈹€鈺?鈹?鈼? Unknown config keys 鈹€鈹€鈹€鈹€鈹€鈹€鈹€鈺?鈹?                            鈹?鈹? - channels.telegram.token  鈹?鈹?                            鈹?鈹溾攢鈹€鈹€鈹€鈹€鈹€鈹€鈹€鈹€鈹€鈹€鈹€鈹€鈹€鈹€鈹€鈹€鈹€鈹€鈹€鈹€鈹€鈹€鈹€鈹€鈹€鈹€鈹€鈹€鈺?鈹?鈼? Doctor 鈹€鈹€鈹€鈹€鈹€鈹€鈹€鈹€鈹€鈹€鈹€鈹€鈹€鈹€鈹€鈹€鈹€鈹€鈹€鈹€鈹€鈹€鈹€鈹€鈹€鈹€鈹€鈹€鈹€鈹€鈹€鈹€鈹€鈹€鈹€鈹€鈹€鈹€鈹€鈹€鈹€鈹€鈹€鈹€鈹€鈹€鈺?鈹?                                                      鈹?鈹? Run "openclaw doctor --fix" to apply these changes.  鈹?鈹? Run "openclaw doctor --fix" to remove these keys.    鈹?鈹?                                                      鈹?鈹溾攢鈹€鈹€鈹€鈹€鈹€鈹€鈹€鈹€鈹€鈹€鈹€鈹€鈹€鈹€鈹€鈹€鈹€鈹€鈹€鈹€鈹€鈹€鈹€鈹€鈹€鈹€鈹€鈹€鈹€鈹€鈹€鈹€鈹€鈹€鈹€鈹€鈹€鈹€鈹€鈹€鈹€鈹€鈹€鈹€鈹€鈹€鈹€鈹€鈹€鈹€鈹€鈹€鈹€鈹€鈺?鈹?鈼? Config 鈹€鈹€鈹€鈹€鈹€鈹€鈹€鈹€鈹€鈹€鈹€鈹€鈹€鈹€鈹€鈹€鈹€鈹€鈹€鈹€鈹€鈹€鈹€鈹€鈹€鈹€鈹€鈹€鈹€鈹€鈹€鈹€鈹€鈹€鈹€鈹€鈹€鈹€鈹€鈹€鈹€鈹€鈹€鈹€鈹€鈹€鈹€鈹€鈹€鈹€鈹€鈺?鈹?                                                           鈹?鈹? Config invalid; doctor will run with best-effort config.  鈹?鈹?                                                           鈹?鈹溾攢鈹€鈹€鈹€鈹€鈹€鈹€鈹€鈹€鈹€鈹€鈹€鈹€鈹€鈹€鈹€鈹€鈹€鈹€鈹€鈹€鈹€鈹€鈹€鈹€鈹€鈹€鈹€鈹€鈹€鈹€鈹€鈹€鈹€鈹€鈹€鈹€鈹€鈹€鈹€鈹€鈹€鈹€鈹€鈹€鈹€鈹€鈹€鈹€鈹€鈹€鈹€鈹€鈹€鈹€鈹€鈹€鈹€鈹€鈹€鈺?鈹?鈼? Doctor changes 鈹€鈹€鈹€鈹€鈹€鈹€鈹€鈹€鈹€鈹€鈹€鈹€鈹€鈹€鈹€鈹€鈹€鈹€鈹€鈹€鈹€鈹€鈹€鈹€鈺?鈹?                                        鈹?鈹? Telegram configured, not enabled yet.  鈹?鈹?                                        鈹?鈹溾攢鈹€鈹€鈹€鈹€鈹€鈹€鈹€鈹€鈹€鈹€鈹€鈹€鈹€鈹€鈹€鈹€鈹€鈹€鈹€鈹€鈹€鈹€鈹€鈹€鈹€鈹€鈹€鈹€鈹€鈹€鈹€鈹€鈹€鈹€鈹€鈹€鈹€鈹€鈹€鈹€鈺?鈹?鈼? Unknown config keys 鈹€鈹€鈹€鈹€鈹€鈹€鈹€鈺?鈹?                            鈹?鈹? - channels.telegram.token  鈹?鈹?                            鈹?鈹溾攢鈹€鈹€鈹€鈹€鈹€鈹€鈹€鈹€鈹€鈹€鈹€鈹€鈹€鈹€鈹€鈹€鈹€鈹€鈹€鈹€鈹€鈹€鈹€鈹€鈹€鈹€鈹€鈹€鈺?鈹?鈼? Doctor 鈹€鈹€鈹€鈹€鈹€鈹€鈹€鈹€鈹€鈹€鈹€鈹€鈹€鈹€鈹€鈹€鈹€鈹€鈹€鈹€鈹€鈹€鈹€鈹€鈹€鈹€鈹€鈹€鈹€鈹€鈹€鈹€鈹€鈹€鈹€鈹€鈹€鈹€鈹€鈹€鈹€鈹€鈹€鈹€鈹€鈹€鈺?鈹?                                                      鈹?鈹? Run "openclaw doctor --fix" to apply these changes.  鈹?鈹? Run "openclaw doctor --fix" to remove these keys.    鈹?鈹?                                                      鈹?鈹溾攢鈹€鈹€鈹€鈹€鈹€鈹€鈹€鈹€鈹€鈹€鈹€鈹€鈹€鈹€鈹€鈹€鈹€鈹€鈹€鈹€鈹€鈹€鈹€鈹€鈹€鈹€鈹€鈹€鈹€鈹€鈹€鈹€鈹€鈹€鈹€鈹€鈹€鈹€鈹€鈹€鈹€鈹€鈹€鈹€鈹€鈹€鈹€鈹€鈹€鈹€鈹€鈹€鈹€鈹€鈺?鈹?鈼? Config 鈹€鈹€鈹€鈹€鈹€鈹€鈹€鈹€鈹€鈹€鈹€鈹€鈹€鈹€鈹€鈹€鈹€鈹€鈹€鈹€鈹€鈹€鈹€鈹€鈹€鈹€鈹€鈹€鈹€鈹€鈹€鈹€鈹€鈹€鈹€鈹€鈹€鈹€鈹€鈹€鈹€鈹€鈹€鈹€鈹€鈹€鈹€鈹€鈹€鈹€鈹€鈺?鈹?                                                           鈹?鈹? Config invalid; doctor will run with best-effort config.  鈹?鈹?                                                           鈹?鈹溾攢鈹€鈹€鈹€鈹€鈹€鈹€鈹€鈹€鈹€鈹€鈹€鈹€鈹€鈹€鈹€鈹€鈹€鈹€鈹€鈹€鈹€鈹€鈹€鈹€鈹€鈹€鈹€鈹€鈹€鈹€鈹€鈹€鈹€鈹€鈹€鈹€鈹€鈹€鈹€鈹€鈹€鈹€鈹€鈹€鈹€鈹€鈹€鈹€鈹€鈹€鈹€鈹€鈹€鈹€鈹€鈹€鈹€鈹€鈹€鈺?鈹?鈼? Doctor changes 鈹€鈹€鈹€鈹€鈹€鈹€鈹€鈹€鈹€鈹€鈹€鈹€鈹€鈹€鈹€鈹€鈹€鈹€鈹€鈹€鈹€鈹€鈹€鈹€鈺?鈹?                                        鈹?鈹? Telegram configured, not enabled yet.  鈹?鈹?                                        鈹?鈹溾攢鈹€鈹€鈹€鈹€鈹€鈹€鈹€鈹€鈹€鈹€鈹€鈹€鈹€鈹€鈹€鈹€鈹€鈹€鈹€鈹€鈹€鈹€鈹€鈹€鈹€鈹€鈹€鈹€鈹€鈹€鈹€鈹€鈹€鈹€鈹€鈹€鈹€鈹€鈹€鈹€鈺?鈹?鈼? Unknown config keys 鈹€鈹€鈹€鈹€鈹€鈹€鈹€鈺?鈹?                            鈹?鈹? - channels.telegram.token  鈹?鈹?                            鈹?鈹溾攢鈹€鈹€鈹€鈹€鈹€鈹€鈹€鈹€鈹€鈹€鈹€鈹€鈹€鈹€鈹€鈹€鈹€鈹€鈹€鈹€鈹€鈹€鈹€鈹€鈹€鈹€鈹€鈹€鈺?鈹?鈼? Doctor 鈹€鈹€鈹€鈹€鈹€鈹€鈹€鈹€鈹€鈹€鈹€鈹€鈹€鈹€鈹€鈹€鈹€鈹€鈹€鈹€鈹€鈹€鈹€鈹€鈹€鈹€鈹€鈹€鈹€鈹€鈹€鈹€鈹€鈹€鈹€鈹€鈹€鈹€鈹€鈹€鈹€鈹€鈹€鈹€鈹€鈹€鈺?鈹?                                                      鈹?鈹? Run "openclaw doctor --fix" to apply these changes.  鈹?鈹? Run "openclaw doctor --fix" to remove these keys.    鈹?鈹?                                                      鈹?鈹溾攢鈹€鈹€鈹€鈹€鈹€鈹€鈹€鈹€鈹€鈹€鈹€鈹€鈹€鈹€鈹€鈹€鈹€鈹€鈹€鈹€鈹€鈹€鈹€鈹€鈹€鈹€鈹€鈹€鈹€鈹€鈹€鈹€鈹€鈹€鈹€鈹€鈹€鈹€鈹€鈹€鈹€鈹€鈹€鈹€鈹€鈹€鈹€鈹€鈹€鈹€鈹€鈹€鈹€鈹€鈺?鈹?鈼? Config 鈹€鈹€鈹€鈹€鈹€鈹€鈹€鈹€鈹€鈹€鈹€鈹€鈹€鈹€鈹€鈹€鈹€鈹€鈹€鈹€鈹€鈹€鈹€鈹€鈹€鈹€鈹€鈹€鈹€鈹€鈹€鈹€鈹€鈹€鈹€鈹€鈹€鈹€鈹€鈹€鈹€鈹€鈹€鈹€鈹€鈹€鈹€鈹€鈹€鈹€鈹€鈺?鈹?                                                           鈹?鈹? Config invalid; doctor will run with best-effort config.  鈹?鈹?                                                           鈹?鈹溾攢鈹€鈹€鈹€鈹€鈹€鈹€鈹€鈹€鈹€鈹€鈹€鈹€鈹€鈹€鈹€鈹€鈹€鈹€鈹€鈹€鈹€鈹€鈹€鈹€鈹€鈹€鈹€鈹€鈹€鈹€鈹€鈹€鈹€鈹€鈹€鈹€鈹€鈹€鈹€鈹€鈹€鈹€鈹€鈹€鈹€鈹€鈹€鈹€鈹€鈹€鈹€鈹€鈹€鈹€鈹€鈹€鈹€鈹€鈹€鈺?鈹?鈼? Doctor changes 鈹€鈹€鈹€鈹€鈹€鈹€鈹€鈹€鈹€鈹€鈹€鈹€鈹€鈹€鈹€鈹€鈹€鈹€鈹€鈹€鈹€鈹€鈹€鈹€鈺?鈹?                                        鈹?鈹? Telegram configured, not enabled yet.  鈹?鈹?                                        鈹?鈹溾攢鈹€鈹€鈹€鈹€鈹€鈹€鈹€鈹€鈹€鈹€鈹€鈹€鈹€鈹€鈹€鈹€鈹€鈹€鈹€鈹€鈹€鈹€鈹€鈹€鈹€鈹€鈹€鈹€鈹€鈹€鈹€鈹€鈹€鈹€鈹€鈹€鈹€鈹€鈹€鈹€鈺?鈹?鈼? Unknown config keys 鈹€鈹€鈹€鈹€鈹€鈹€鈹€鈺?鈹?                            鈹?鈹? - channels.telegram.token  鈹?鈹?                            鈹?鈹溾攢鈹€鈹€鈹€鈹€鈹€鈹€鈹€鈹€鈹€鈹€鈹€鈹€鈹€鈹€鈹€鈹€鈹€鈹€鈹€鈹€鈹€鈹€鈹€鈹€鈹€鈹€鈹€鈹€鈺?鈹?鈼? Doctor 鈹€鈹€鈹€鈹€鈹€鈹€鈹€鈹€鈹€鈹€鈹€鈹€鈹€鈹€鈹€鈹€鈹€鈹€鈹€鈹€鈹€鈹€鈹€鈹€鈹€鈹€鈹€鈹€鈹€鈹€鈹€鈹€鈹€鈹€鈹€鈹€鈹€鈹€鈹€鈹€鈹€鈹€鈹€鈹€鈹€鈹€鈺?鈹?                                                      鈹?鈹? Run "openclaw doctor --fix" to apply these changes.  鈹?鈹? Run "openclaw doctor --fix" to remove these keys.    鈹?鈹?                                                      鈹?鈹溾攢鈹€鈹€鈹€鈹€鈹€鈹€鈹€鈹€鈹€鈹€鈹€鈹€鈹€鈹€鈹€鈹€鈹€鈹€鈹€鈹€鈹€鈹€鈹€鈹€鈹€鈹€鈹€鈹€鈹€鈹€鈹€鈹€鈹€鈹€鈹€鈹€鈹€鈹€鈹€鈹€鈹€鈹€鈹€鈹€鈹€鈹€鈹€鈹€鈹€鈹€鈹€鈹€鈹€鈹€鈺?鈹?鈼? Config 鈹€鈹€鈹€鈹€鈹€鈹€鈹€鈹€鈹€鈹€鈹€鈹€鈹€鈹€鈹€鈹€鈹€鈹€鈹€鈹€鈹€鈹€鈹€鈹€鈹€鈹€鈹€鈹€鈹€鈹€鈹€鈹€鈹€鈹€鈹€鈹€鈹€鈹€鈹€鈹€鈹€鈹€鈹€鈹€鈹€鈹€鈹€鈹€鈹€鈹€鈹€鈺?鈹?                                                           鈹?鈹? Config invalid; doctor will run with best-effort config.  鈹?鈹?                                                           鈹?鈹溾攢鈹€鈹€鈹€鈹€鈹€鈹€鈹€鈹€鈹€鈹€鈹€鈹€鈹€鈹€鈹€鈹€鈹€鈹€鈹€鈹€鈹€鈹€鈹€鈹€鈹€鈹€鈹€鈹€鈹€鈹€鈹€鈹€鈹€鈹€鈹€鈹€鈹€鈹€鈹€鈹€鈹€鈹€鈹€鈹€鈹€鈹€鈹€鈹€鈹€鈹€鈹€鈹€鈹€鈹€鈹€鈹€鈹€鈹€鈹€鈺?鈹?鈼? Doctor changes 鈹€鈹€鈹€鈹€鈹€鈹€鈹€鈹€鈹€鈹€鈹€鈹€鈹€鈹€鈹€鈹€鈹€鈹€鈹€鈹€鈹€鈹€鈹€鈹€鈺?鈹?                                        鈹?鈹? Telegram configured, not enabled yet.  鈹?鈹?                                        鈹?鈹溾攢鈹€鈹€鈹€鈹€鈹€鈹€鈹€鈹€鈹€鈹€鈹€鈹€鈹€鈹€鈹€鈹€鈹€鈹€鈹€鈹€鈹€鈹€鈹€鈹€鈹€鈹€鈹€鈹€鈹€鈹€鈹€鈹€鈹€鈹€鈹€鈹€鈹€鈹€鈹€鈹€鈺?鈹?鈼? Unknown config keys 鈹€鈹€鈹€鈹€鈹€鈹€鈹€鈺?鈹?                            鈹?鈹? - channels.telegram.token  鈹?鈹?                            鈹?鈹溾攢鈹€鈹€鈹€鈹€鈹€鈹€鈹€鈹€鈹€鈹€鈹€鈹€鈹€鈹€鈹€鈹€鈹€鈹€鈹€鈹€鈹€鈹€鈹€鈹€鈹€鈹€鈹€鈹€鈺?鈹?鈼? Doctor 鈹€鈹€鈹€鈹€鈹€鈹€鈹€鈹€鈹€鈹€鈹€鈹€鈹€鈹€鈹€鈹€鈹€鈹€鈹€鈹€鈹€鈹€鈹€鈹€鈹€鈹€鈹€鈹€鈹€鈹€鈹€鈹€鈹€鈹€鈹€鈹€鈹€鈹€鈹€鈹€鈹€鈹€鈹€鈹€鈹€鈹€鈺?鈹?                                                      鈹?鈹? Run "openclaw doctor --fix" to apply these changes.  鈹?鈹? Run "openclaw doctor --fix" to remove these keys.    鈹?鈹?                                                      鈹?鈹溾攢鈹€鈹€鈹€鈹€鈹€鈹€鈹€鈹€鈹€鈹€鈹€鈹€鈹€鈹€鈹€鈹€鈹€鈹€鈹€鈹€鈹€鈹€鈹€鈹€鈹€鈹€鈹€鈹€鈹€鈹€鈹€鈹€鈹€鈹€鈹€鈹€鈹€鈹€鈹€鈹€鈹€鈹€鈹€鈹€鈹€鈹€鈹€鈹€鈹€鈹€鈹€鈹€鈹€鈹€鈺?鈹?鈼? Config 鈹€鈹€鈹€鈹€鈹€鈹€鈹€鈹€鈹€鈹€鈹€鈹€鈹€鈹€鈹€鈹€鈹€鈹€鈹€鈹€鈹€鈹€鈹€鈹€鈹€鈹€鈹€鈹€鈹€鈹€鈹€鈹€鈹€鈹€鈹€鈹€鈹€鈹€鈹€鈹€鈹€鈹€鈹€鈹€鈹€鈹€鈹€鈹€鈹€鈹€鈹€鈺?鈹?                                                           鈹?鈹? Config invalid; doctor will run with best-effort config.  鈹?鈹?                                                           鈹?鈹溾攢鈹€鈹€鈹€鈹€鈹€鈹€鈹€鈹€鈹€鈹€鈹€鈹€鈹€鈹€鈹€鈹€鈹€鈹€鈹€鈹€鈹€鈹€鈹€鈹€鈹€鈹€鈹€鈹€鈹€鈹€鈹€鈹€鈹€鈹€鈹€鈹€鈹€鈹€鈹€鈹€鈹€鈹€鈹€鈹€鈹€鈹€鈹€鈹€鈹€鈹€鈹€鈹€鈹€鈹€鈹€鈹€鈹€鈹€鈹€鈺?鈹?鈼? Doctor changes 鈹€鈹€鈹€鈹€鈹€鈹€鈹€鈹€鈹€鈹€鈹€鈹€鈹€鈹€鈹€鈹€鈹€鈹€鈹€鈹€鈹€鈹€鈹€鈹€鈺?鈹?                                        鈹?鈹? Telegram configured, not enabled yet.  鈹?鈹?                                        鈹?鈹溾攢鈹€鈹€鈹€鈹€鈹€鈹€鈹€鈹€鈹€鈹€鈹€鈹€鈹€鈹€鈹€鈹€鈹€鈹€鈹€鈹€鈹€鈹€鈹€鈹€鈹€鈹€鈹€鈹€鈹€鈹€鈹€鈹€鈹€鈹€鈹€鈹€鈹€鈹€鈹€鈹€鈺?鈹?鈼? Unknown config keys 鈹€鈹€鈹€鈹€鈹€鈹€鈹€鈺?鈹?                            鈹?鈹? - channels.telegram.token  鈹?鈹?                            鈹?鈹溾攢鈹€鈹€鈹€鈹€鈹€鈹€鈹€鈹€鈹€鈹€鈹€鈹€鈹€鈹€鈹€鈹€鈹€鈹€鈹€鈹€鈹€鈹€鈹€鈹€鈹€鈹€鈹€鈹€鈺?鈹?鈼? Doctor 鈹€鈹€鈹€鈹€鈹€鈹€鈹€鈹€鈹€鈹€鈹€鈹€鈹€鈹€鈹€鈹€鈹€鈹€鈹€鈹€鈹€鈹€鈹€鈹€鈹€鈹€鈹€鈹€鈹€鈹€鈹€鈹€鈹€鈹€鈹€鈹€鈹€鈹€鈹€鈹€鈹€鈹€鈹€鈹€鈹€鈹€鈺?鈹?                                                      鈹?鈹? Run "openclaw doctor --fix" to apply these changes.  鈹?鈹? Run "openclaw doctor --fix" to remove these keys.    鈹?鈹?                                                      鈹?鈹溾攢鈹€鈹€鈹€鈹€鈹€鈹€鈹€鈹€鈹€鈹€鈹€鈹€鈹€鈹€鈹€鈹€鈹€鈹€鈹€鈹€鈹€鈹€鈹€鈹€鈹€鈹€鈹€鈹€鈹€鈹€鈹€鈹€鈹€鈹€鈹€鈹€鈹€鈹€鈹€鈹€鈹€鈹€鈹€鈹€鈹€鈹€鈹€鈹€鈹€鈹€鈹€鈹€鈹€鈹€鈺?鈹?鈼? Config 鈹€鈹€鈹€鈹€鈹€鈹€鈹€鈹€鈹€鈹€鈹€鈹€鈹€鈹€鈹€鈹€鈹€鈹€鈹€鈹€鈹€鈹€鈹€鈹€鈹€鈹€鈹€鈹€鈹€鈹€鈹€鈹€鈹€鈹€鈹€鈹€鈹€鈹€鈹€鈹€鈹€鈹€鈹€鈹€鈹€鈹€鈹€鈹€鈹€鈹€鈹€鈺?鈹?                                                           鈹?鈹? Config invalid; doctor will run with best-effort config.  鈹?鈹?                                                           鈹?鈹溾攢鈹€鈹€鈹€鈹€鈹€鈹€鈹€鈹€鈹€鈹€鈹€鈹€鈹€鈹€鈹€鈹€鈹€鈹€鈹€鈹€鈹€鈹€鈹€鈹€鈹€鈹€鈹€鈹€鈹€鈹€鈹€鈹€鈹€鈹€鈹€鈹€鈹€鈹€鈹€鈹€鈹€鈹€鈹€鈹€鈹€鈹€鈹€鈹€鈹€鈹€鈹€鈹€鈹€鈹€鈹€鈹€鈹€鈹€鈹€鈺?鈹?鈼? Doctor changes 鈹€鈹€鈹€鈹€鈹€鈹€鈹€鈹€鈹€鈹€鈹€鈹€鈹€鈹€鈹€鈹€鈹€鈹€鈹€鈹€鈹€鈹€鈹€鈹€鈺?鈹?                                        鈹?鈹? Telegram configured, not enabled yet.  鈹?鈹?                                        鈹?鈹溾攢鈹€鈹€鈹€鈹€鈹€鈹€鈹€鈹€鈹€鈹€鈹€鈹€鈹€鈹€鈹€鈹€鈹€鈹€鈹€鈹€鈹€鈹€鈹€鈹€鈹€鈹€鈹€鈹€鈹€鈹€鈹€鈹€鈹€鈹€鈹€鈹€鈹€鈹€鈹€鈹€鈺?鈹?鈼? Unknown config keys 鈹€鈹€鈹€鈹€鈹€鈹€鈹€鈺?鈹?                            鈹?鈹? - channels.telegram.token  鈹?鈹?                            鈹?鈹溾攢鈹€鈹€鈹€鈹€鈹€鈹€鈹€鈹€鈹€鈹€鈹€鈹€鈹€鈹€鈹€鈹€鈹€鈹€鈹€鈹€鈹€鈹€鈹€鈹€鈹€鈹€鈹€鈹€鈺?鈹?鈼? Doctor 鈹€鈹€鈹€鈹€鈹€鈹€鈹€鈹€鈹€鈹€鈹€鈹€鈹€鈹€鈹€鈹€鈹€鈹€鈹€鈹€鈹€鈹€鈹€鈹€鈹€鈹€鈹€鈹€鈹€鈹€鈹€鈹€鈹€鈹€鈹€鈹€鈹€鈹€鈹€鈹€鈹€鈹€鈹€鈹€鈹€鈹€鈺?鈹?                                                      鈹?鈹? Run "openclaw doctor --fix" to apply these changes.  鈹?鈹? Run "openclaw doctor --fix" to remove these keys.    鈹?鈹?                                                      鈹?鈹溾攢鈹€鈹€鈹€鈹€鈹€鈹€鈹€鈹€鈹€鈹€鈹€鈹€鈹€鈹€鈹€鈹€鈹€鈹€鈹€鈹€鈹€鈹€鈹€鈹€鈹€鈹€鈹€鈹€鈹€鈹€鈹€鈹€鈹€鈹€鈹€鈹€鈹€鈹€鈹€鈹€鈹€鈹€鈹€鈹€鈹€鈹€鈹€鈹€鈹€鈹€鈹€鈹€鈹€鈹€鈺?[90m2026-01-31T10:55:14.026Z[39m [35m[canvas][39m [36mhost mounted at http://0.0.0.0:18789/__openclaw__/canvas/ (root /home/node/.openclaw/canvas)[39m
+[90m2026-01-31T10:55:14.110Z[39m [36m[heartbeat][39m [36mstarted[39m
+[90m2026-01-31T10:55:14.117Z[39m [36m[gateway][39m [36magent model: anthropic/claude-opus-4-5[39m
+[90m2026-01-31T10:55:14.121Z[39m [36m[gateway][39m [36mlistening on ws://0.0.0.0:18789 (PID 7)[39m
+[90m2026-01-31T10:55:14.127Z[39m [36m[gateway][39m [36mlog file: /tmp/openclaw/openclaw-2026-01-31.log[39m
+[90m2026-01-31T10:55:14.135Z[39m [35m[browser/service][39m [36mBrowser control service ready (profiles=2)[39m
+[90m2026-01-31T10:56:35.853Z[39m [36m[gateway][39m [36msignal SIGTERM received[39m
+[90m2026-01-31T10:56:35.858Z[39m [36m[gateway][39m [36mreceived SIGTERM; shutting down[39m
+[90m2026-01-31T10:56:35.879Z[39m [34m[gmail-watcher][39m [36mgmail watcher stopped[39m
+[90m2026-01-31T10:55:16.396Z[39m [36m[ws][39m [33mclosed
+ before connect conn=d2a3ec38-5df5-41b9-a45a-e904995153f8 rem
+ote=172.20.0.1 fwd=n/a origin=http://127.0.0.1:18789 host=127
+.0.0.1:18789 ua=Mozilla/5.0 (Windows NT 10.0; Win64; x64) App
+leWebKit/537.36 (KHTML, like Gecko) Chrome/143.0.0.0 Safari/5
+37.36 code=4008 reason=connect failed[39m
+[90m2026-01-31T10:55:32.421Z[39m [36m[ws][39m [33mclosed
+ before connect conn=0208b5c5-2f5f-4ffd-b419-baa008ba972f rem
+ote=172.20.0.1 fwd=n/a origin=http://127.0.0.1:18789 host=127
+.0.0.1:18789 ua=Mozilla/5.0 (Windows NT 10.0; Win64; x64) App
+leWebKit/537.36 (KHTML, like Gecko) Chrome/143.0.0.0 Safari/5
+37.36 code=1008 reason=pairing required[39m
+[90m2026-01-31T10:55:48.483Z[39m [36m[ws][39m [33mclosed
+ before connect conn=d2c326d0-5f6a-4070-99ac-dcaa61401df5 rem
+ote=172.20.0.1 fwd=n/a origin=http://127.0.0.1:18789 host=127
+.0.0.1:18789 ua=Mozilla/5.0 (Windows NT 10.0; Win64; x64) App
+leWebKit/537.36 (KHTML, like Gecko) Chrome/143.0.0.0 Safari/5
+37.36 code=1008 reason=pairing required[39m
+[90m2026-01-31T10:56:04.381Z[39m [36m[ws][39m [33mclosed
+ before connect conn=9508db2b-76b4-4982-aacd-8718fbda0006 rem
+ote=172.20.0.1 fwd=n/a origin=http://127.0.0.1:18789 host=127
+.0.0.1:18789 ua=Mozilla/5.0 (Windows NT 10.0; Win64; x64) App
+leWebKit/537.36 (KHTML, like Gecko) Chrome/143.0.0.0 Safari/5
+37.36 code=1008 reason=pairing required[39m
+[90m2026-01-31T10:56:20.398Z[39m [36m[ws][39m [33mclosed
+ before connect conn=36f91276-8930-4c26-9b00-7e89960c7258 rem
+ote=172.20.0.1 fwd=n/a origin=http://127.0.0.1:18789 host=127
+.0.0.1:18789 ua=Mozilla/5.0 (Windows NT 10.0; Win64; x64) App
+leWebKit/537.36 (KHTML, like Gecko) Chrome/143.0.0.0 Safari/5
+37.36 code=1008 reason=pairing required[39m
+2026-01-31T10:56:35.838Z Invalid config at /home/node/.opencl
+aw/openclaw.json:\n- skills: Unrecognized key: "telegram"
+2026-01-31T10:56:35.869Z Invalid config at /home/node/.opencl
+aw/openclaw.json:\n- skills: Unrecognized key: "telegram"
+Invalid config at /home/node/.openclaw/openclaw.json:\n- skil
+ls: Unrecognized key: "telegram"
+Config invalid
+File: ~/.openclaw/openclaw.json
+Problem:
+  - skills: Unrecognized key: "telegram"
+
+Run: openclaw doctor --fix
+Invalid config at /home/node/.openclaw/openclaw.json:\n- skil
+ls: Unrecognized key: "telegram"
+Config invalid
+File: ~/.openclaw/openclaw.json
+Problem:
+  - skills: Unrecognized key: "telegram"
+
+Run: openclaw doctor --fix
+Invalid config at /home/node/.openclaw/openclaw.json:\n- skil
+ls: Unrecognized key: "telegram"
+Config invalid
+File: ~/.openclaw/openclaw.json
+Problem:
+  - skills: Unrecognized key: "telegram"
+
+Run: openclaw doctor --fix
+Invalid config at /home/node/.openclaw/openclaw.json:\n- skil
+ls: Unrecognized key: "telegram"
+Config invalid
+File: ~/.openclaw/openclaw.json
+Problem:
+  - skills: Unrecognized key: "telegram"
+鈹?鈼? Config 鈹€鈹€鈹€鈹€鈹€鈹€鈹€鈹€鈹€鈹€鈹€鈹€鈹€鈹€鈹€鈹€鈹€鈹€鈹€鈹€鈹€鈹€鈹€鈹€鈹€鈹€鈹€鈹€鈹€鈹€鈹€鈹€鈹€鈹€鈹€鈹€鈹€鈹€鈹€鈹€鈹€鈹€鈹€鈹€鈹€鈹€鈹€鈹€鈹€鈹€鈹€鈺?鈹?                                                           鈹?鈹? Config invalid; doctor will run with best-effort config.  鈹?鈹?                                                           鈹?鈹溾攢鈹€鈹€鈹€鈹€鈹€鈹€鈹€鈹€鈹€鈹€鈹€鈹€鈹€鈹€鈹€鈹€鈹€鈹€鈹€鈹€鈹€鈹€鈹€鈹€鈹€鈹€鈹€鈹€鈹€鈹€鈹€鈹€鈹€鈹€鈹€鈹€鈹€鈹€鈹€鈹€鈹€鈹€鈹€鈹€鈹€鈹€鈹€鈹€鈹€鈹€鈹€鈹€鈹€鈹€鈹€鈹€鈹€鈹€鈹€鈺?鈹?鈼? Unknown config keys 鈹€鈺?鈹?                      鈹?鈹? - skills.telegram    鈹?鈹?                      鈹?鈹溾攢鈹€鈹€鈹€鈹€鈹€鈹€鈹€鈹€鈹€鈹€鈹€鈹€鈹€鈹€鈹€鈹€鈹€鈹€鈹€鈹€鈹€鈹€鈺?鈹?鈼? Doctor 鈹€鈹€鈹€鈹€鈹€鈹€鈹€鈹€鈹€鈹€鈹€鈹€鈹€鈹€鈹€鈹€鈹€鈹€鈹€鈹€鈹€鈹€鈹€鈹€鈹€鈹€鈹€鈹€鈹€鈹€鈹€鈹€鈹€鈹€鈹€鈹€鈹€鈹€鈹€鈹€鈹€鈹€鈹€鈹€鈺?鈹?                                                    鈹?鈹? Run "openclaw doctor --fix" to remove these keys.  鈹?鈹?                                                    鈹?鈹溾攢鈹€鈹€鈹€鈹€鈹€鈹€鈹€鈹€鈹€鈹€鈹€鈹€鈹€鈹€鈹€鈹€鈹€鈹€鈹€鈹€鈹€鈹€鈹€鈹€鈹€鈹€鈹€鈹€鈹€鈹€鈹€鈹€鈹€鈹€鈹€鈹€鈹€鈹€鈹€鈹€鈹€鈹€鈹€鈹€鈹€鈹€鈹€鈹€鈹€鈹€鈹€鈹€鈺?鈹?鈼? Config 鈹€鈹€鈹€鈹€鈹€鈹€鈹€鈹€鈹€鈹€鈹€鈹€鈹€鈹€鈹€鈹€鈹€鈹€鈹€鈹€鈹€鈹€鈹€鈹€鈹€鈹€鈹€鈹€鈹€鈹€鈹€鈹€鈹€鈹€鈹€鈹€鈹€鈹€鈹€鈹€鈹€鈹€鈹€鈹€鈹€鈹€鈹€鈹€鈹€鈹€鈹€鈺?鈹?                                                           鈹?鈹? Config invalid; doctor will run with best-effort config.  鈹?鈹?                                                           鈹?鈹溾攢鈹€鈹€鈹€鈹€鈹€鈹€鈹€鈹€鈹€鈹€鈹€鈹€鈹€鈹€鈹€鈹€鈹€鈹€鈹€鈹€鈹€鈹€鈹€鈹€鈹€鈹€鈹€鈹€鈹€鈹€鈹€鈹€鈹€鈹€鈹€鈹€鈹€鈹€鈹€鈹€鈹€鈹€鈹€鈹€鈹€鈹€鈹€鈹€鈹€鈹€鈹€鈹€鈹€鈹€鈹€鈹€鈹€鈹€鈹€鈺?鈹?鈼? Unknown config keys 鈹€鈺?鈹?                      鈹?鈹? - skills.telegram    鈹?鈹?                      鈹?鈹溾攢鈹€鈹€鈹€鈹€鈹€鈹€鈹€鈹€鈹€鈹€鈹€鈹€鈹€鈹€鈹€鈹€鈹€鈹€鈹€鈹€鈹€鈹€鈺?鈹?鈼? Doctor 鈹€鈹€鈹€鈹€鈹€鈹€鈹€鈹€鈹€鈹€鈹€鈹€鈹€鈹€鈹€鈹€鈹€鈹€鈹€鈹€鈹€鈹€鈹€鈹€鈹€鈹€鈹€鈹€鈹€鈹€鈹€鈹€鈹€鈹€鈹€鈹€鈹€鈹€鈹€鈹€鈹€鈹€鈹€鈹€鈺?鈹?                                                    鈹?鈹? Run "openclaw doctor --fix" to remove these keys.  鈹?鈹?                                                    鈹?鈹溾攢鈹€鈹€鈹€鈹€鈹€鈹€鈹€鈹€鈹€鈹€鈹€鈹€鈹€鈹€鈹€鈹€鈹€鈹€鈹€鈹€鈹€鈹€鈹€鈹€鈹€鈹€鈹€鈹€鈹€鈹€鈹€鈹€鈹€鈹€鈹€鈹€鈹€鈹€鈹€鈹€鈹€鈹€鈹€鈹€鈹€鈹€鈹€鈹€鈹€鈹€鈹€鈹€鈺?鈹?鈼? Config 鈹€鈹€鈹€鈹€鈹€鈹€鈹€鈹€鈹€鈹€鈹€鈹€鈹€鈹€鈹€鈹€鈹€鈹€鈹€鈹€鈹€鈹€鈹€鈹€鈹€鈹€鈹€鈹€鈹€鈹€鈹€鈹€鈹€鈹€鈹€鈹€鈹€鈹€鈹€鈹€鈹€鈹€鈹€鈹€鈹€鈹€鈹€鈹€鈹€鈹€鈹€鈺?鈹?                                                           鈹?鈹? Config invalid; doctor will run with best-effort config.  鈹?鈹?                                                           鈹?鈹溾攢鈹€鈹€鈹€鈹€鈹€鈹€鈹€鈹€鈹€鈹€鈹€鈹€鈹€鈹€鈹€鈹€鈹€鈹€鈹€鈹€鈹€鈹€鈹€鈹€鈹€鈹€鈹€鈹€鈹€鈹€鈹€鈹€鈹€鈹€鈹€鈹€鈹€鈹€鈹€鈹€鈹€鈹€鈹€鈹€鈹€鈹€鈹€鈹€鈹€鈹€鈹€鈹€鈹€鈹€鈹€鈹€鈹€鈹€鈹€鈺?鈹?鈼? Unknown config keys 鈹€鈺?鈹?                      鈹?鈹? - skills.telegram    鈹?鈹?                      鈹?鈹溾攢鈹€鈹€鈹€鈹€鈹€鈹€鈹€鈹€鈹€鈹€鈹€鈹€鈹€鈹€鈹€鈹€鈹€鈹€鈹€鈹€鈹€鈹€鈺?鈹?鈼? Doctor 鈹€鈹€鈹€鈹€鈹€鈹€鈹€鈹€鈹€鈹€鈹€鈹€鈹€鈹€鈹€鈹€鈹€鈹€鈹€鈹€鈹€鈹€鈹€鈹€鈹€鈹€鈹€鈹€鈹€鈹€鈹€鈹€鈹€鈹€鈹€鈹€鈹€鈹€鈹€鈹€鈹€鈹€鈹€鈹€鈺?鈹?                                                    鈹?鈹? Run "openclaw doctor --fix" to remove these keys.  鈹?鈹?                                                    鈹?鈹溾攢鈹€鈹€鈹€鈹€鈹€鈹€鈹€鈹€鈹€鈹€鈹€鈹€鈹€鈹€鈹€鈹€鈹€鈹€鈹€鈹€鈹€鈹€鈹€鈹€鈹€鈹€鈹€鈹€鈹€鈹€鈹€鈹€鈹€鈹€鈹€鈹€鈹€鈹€鈹€鈹€鈹€鈹€鈹€鈹€鈹€鈹€鈹€鈹€鈹€鈹€鈹€鈹€鈺?鈹?鈼? Config 鈹€鈹€鈹€鈹€鈹€鈹€鈹€鈹€鈹€鈹€鈹€鈹€鈹€鈹€鈹€鈹€鈹€鈹€鈹€鈹€鈹€鈹€鈹€鈹€鈹€鈹€鈹€鈹€鈹€鈹€鈹€鈹€鈹€鈹€鈹€鈹€鈹€鈹€鈹€鈹€鈹€鈹€鈹€鈹€鈹€鈹€鈹€鈹€鈹€鈹€鈹€鈺?鈹?                                                           鈹?鈹? Config invalid; doctor will run with best-effort config.  鈹?鈹?                                                           鈹?鈹溾攢鈹€鈹€鈹€鈹€鈹€鈹€鈹€鈹€鈹€鈹€鈹€鈹€鈹€鈹€鈹€鈹€鈹€鈹€鈹€鈹€鈹€鈹€鈹€鈹€鈹€鈹€鈹€鈹€鈹€鈹€鈹€鈹€鈹€鈹€鈹€鈹€鈹€鈹€鈹€鈹€鈹€鈹€鈹€鈹€鈹€鈹€鈹€鈹€鈹€鈹€鈹€鈹€鈹€鈹€鈹€鈹€鈹€鈹€鈹€鈺?鈹?鈼? Unknown config keys 鈹€鈺?鈹?                      鈹?鈹? - skills.telegram    鈹?鈹?                      鈹?鈹溾攢鈹€鈹€鈹€鈹€鈹€鈹€鈹€鈹€鈹€鈹€鈹€鈹€鈹€鈹€鈹€鈹€鈹€鈹€鈹€鈹€鈹€鈹€鈺?鈹?鈼? Doctor 鈹€鈹€鈹€鈹€鈹€鈹€鈹€鈹€鈹€鈹€鈹€鈹€鈹€鈹€鈹€鈹€鈹€鈹€鈹€鈹€鈹€鈹€鈹€鈹€鈹€鈹€鈹€鈹€鈹€鈹€鈹€鈹€鈹€鈹€鈹€鈹€鈹€鈹€鈹€鈹€鈹€鈹€鈹€鈹€鈺?鈹?                                                    鈹?鈹? Run "openclaw doctor --fix" to remove these keys.  鈹?鈹?                                                    鈹?鈹溾攢鈹€鈹€鈹€鈹€鈹€鈹€鈹€鈹€鈹€鈹€鈹€鈹€鈹€鈹€鈹€鈹€鈹€鈹€鈹€鈹€鈹€鈹€鈹€鈹€鈹€鈹€鈹€鈹€鈹€鈹€鈹€鈹€鈹€鈹€鈹€鈹€鈹€鈹€鈹€鈹€鈹€鈹€鈹€鈹€鈹€鈹€鈹€鈹€鈹€鈹€鈹€鈹€鈺?鈹?鈼? Config 鈹€鈹€鈹€鈹€鈹€鈹€鈹€鈹€鈹€鈹€鈹€鈹€鈹€鈹€鈹€鈹€鈹€鈹€鈹€鈹€鈹€鈹€鈹€鈹€鈹€鈹€鈹€鈹€鈹€鈹€鈹€鈹€鈹€鈹€鈹€鈹€鈹€鈹€鈹€鈹€鈹€鈹€鈹€鈹€鈹€鈹€鈹€鈹€鈹€鈹€鈹€鈺?鈹?                                                           鈹?鈹? Config invalid; doctor will run with best-effort config.  鈹?鈹?                                                           鈹?鈹溾攢鈹€鈹€鈹€鈹€鈹€鈹€鈹€鈹€鈹€鈹€鈹€鈹€鈹€鈹€鈹€鈹€鈹€鈹€鈹€鈹€鈹€鈹€鈹€鈹€鈹€鈹€鈹€鈹€鈹€鈹€鈹€鈹€鈹€鈹€鈹€鈹€鈹€鈹€鈹€鈹€鈹€鈹€鈹€鈹€鈹€鈹€鈹€鈹€鈹€鈹€鈹€鈹€鈹€鈹€鈹€鈹€鈹€鈹€鈹€鈺?鈹?鈼? Unknown config keys 鈹€鈺?鈹?                      鈹?鈹? - skills.telegram    鈹?鈹?                      鈹?鈹溾攢鈹€鈹€鈹€鈹€鈹€鈹€鈹€鈹€鈹€鈹€鈹€鈹€鈹€鈹€鈹€鈹€鈹€鈹€鈹€鈹€鈹€鈹€鈺?鈹?鈼? Doctor 鈹€鈹€鈹€鈹€鈹€鈹€鈹€鈹€鈹€鈹€鈹€鈹€鈹€鈹€鈹€鈹€鈹€鈹€鈹€鈹€鈹€鈹€鈹€鈹€鈹€鈹€鈹€鈹€鈹€鈹€鈹€鈹€鈹€鈹€鈹€鈹€鈹€鈹€鈹€鈹€鈹€鈹€鈹€鈹€鈺?鈹?                                                    鈹?鈹? Run "openclaw doctor --fix" to remove these keys.  鈹?鈹?                                                    鈹?鈹溾攢鈹€鈹€鈹€鈹€鈹€鈹€鈹€鈹€鈹€鈹€鈹€鈹€鈹€鈹€鈹€鈹€鈹€鈹€鈹€鈹€鈹€鈹€鈹€鈹€鈹€鈹€鈹€鈹€鈹€鈹€鈹€鈹€鈹€鈹€鈹€鈹€鈹€鈹€鈹€鈹€鈹€鈹€鈹€鈹€鈹€鈹€鈹€鈹€鈹€鈹€鈹€鈹€鈺?鈹?鈼? Config 鈹€鈹€鈹€鈹€鈹€鈹€鈹€鈹€鈹€鈹€鈹€鈹€鈹€鈹€鈹€鈹€鈹€鈹€鈹€鈹€鈹€鈹€鈹€鈹€鈹€鈹€鈹€鈹€鈹€鈹€鈹€鈹€鈹€鈹€鈹€鈹€鈹€鈹€鈹€鈹€鈹€鈹€鈹€鈹€鈹€鈹€鈹€鈹€鈹€鈹€鈹€鈺?鈹?                                                           鈹?鈹? Config invalid; doctor will run with best-effort config.  鈹?鈹?                                                           鈹?鈹溾攢鈹€鈹€鈹€鈹€鈹€鈹€鈹€鈹€鈹€鈹€鈹€鈹€鈹€鈹€鈹€鈹€鈹€鈹€鈹€鈹€鈹€鈹€鈹€鈹€鈹€鈹€鈹€鈹€鈹€鈹€鈹€鈹€鈹€鈹€鈹€鈹€鈹€鈹€鈹€鈹€鈹€鈹€鈹€鈹€鈹€鈹€鈹€鈹€鈹€鈹€鈹€鈹€鈹€鈹€鈹€鈹€鈹€鈹€鈹€鈺?鈹?鈼? Unknown config keys 鈹€鈺?鈹?                      鈹?鈹? - skills.telegram    鈹?鈹?                      鈹?鈹溾攢鈹€鈹€鈹€鈹€鈹€鈹€鈹€鈹€鈹€鈹€鈹€鈹€鈹€鈹€鈹€鈹€鈹€鈹€鈹€鈹€鈹€鈹€鈺?鈹?鈼? Doctor 鈹€鈹€鈹€鈹€鈹€鈹€鈹€鈹€鈹€鈹€鈹€鈹€鈹€鈹€鈹€鈹€鈹€鈹€鈹€鈹€鈹€鈹€鈹€鈹€鈹€鈹€鈹€鈹€鈹€鈹€鈹€鈹€鈹€鈹€鈹€鈹€鈹€鈹€鈹€鈹€鈹€鈹€鈹€鈹€鈺?鈹?                                                    鈹?鈹? Run "openclaw doctor --fix" to remove these keys.  鈹?鈹?                                                    鈹?鈹溾攢鈹€鈹€鈹€鈹€鈹€鈹€鈹€鈹€鈹€鈹€鈹€鈹€鈹€鈹€鈹€鈹€鈹€鈹€鈹€鈹€鈹€鈹€鈹€鈹€鈹€鈹€鈹€鈹€鈹€鈹€鈹€鈹€鈹€鈹€鈹€鈹€鈹€鈹€鈹€鈹€鈹€鈹€鈹€鈹€鈹€鈹€鈹€鈹€鈹€鈹€鈹€鈹€鈺?鈹?鈼? Config 鈹€鈹€鈹€鈹€鈹€鈹€鈹€鈹€鈹€鈹€鈹€鈹€鈹€鈹€鈹€鈹€鈹€鈹€鈹€鈹€鈹€鈹€鈹€鈹€鈹€鈹€鈹€鈹€鈹€鈹€鈹€鈹€鈹€鈹€鈹€鈹€鈹€鈹€鈹€鈹€鈹€鈹€鈹€鈹€鈹€鈹€鈹€鈹€鈹€鈹€鈹€鈺?鈹?                                                           鈹?鈹? Config invalid; doctor will run with best-effort config.  鈹?鈹?                                                           鈹?鈹溾攢鈹€鈹€鈹€鈹€鈹€鈹€鈹€鈹€鈹€鈹€鈹€鈹€鈹€鈹€鈹€鈹€鈹€鈹€鈹€鈹€鈹€鈹€鈹€鈹€鈹€鈹€鈹€鈹€鈹€鈹€鈹€鈹€鈹€鈹€鈹€鈹€鈹€鈹€鈹€鈹€鈹€鈹€鈹€鈹€鈹€鈹€鈹€鈹€鈹€鈹€鈹€鈹€鈹€鈹€鈹€鈹€鈹€鈹€鈹€鈺?鈹?鈼? Unknown config keys 鈹€鈺?鈹?                      鈹?鈹? - skills.telegram    鈹?鈹?                      鈹?鈹溾攢鈹€鈹€鈹€鈹€鈹€鈹€鈹€鈹€鈹€鈹€鈹€鈹€鈹€鈹€鈹€鈹€鈹€鈹€鈹€鈹€鈹€鈹€鈺?鈹?鈼? Doctor 鈹€鈹€鈹€鈹€鈹€鈹€鈹€鈹€鈹€鈹€鈹€鈹€鈹€鈹€鈹€鈹€鈹€鈹€鈹€鈹€鈹€鈹€鈹€鈹€鈹€鈹€鈹€鈹€鈹€鈹€鈹€鈹€鈹€鈹€鈹€鈹€鈹€鈹€鈹€鈹€鈹€鈹€鈹€鈹€鈺?鈹?                                                    鈹?鈹? Run "openclaw doctor --fix" to remove these keys.  鈹?鈹?                                                    鈹?鈹溾攢鈹€鈹€鈹€鈹€鈹€鈹€鈹€鈹€鈹€鈹€鈹€鈹€鈹€鈹€鈹€鈹€鈹€鈹€鈹€鈹€鈹€鈹€鈹€鈹€鈹€鈹€鈹€鈹€鈹€鈹€鈹€鈹€鈹€鈹€鈹€鈹€鈹€鈹€鈹€鈹€鈹€鈹€鈹€鈹€鈹€鈹€鈹€鈹€鈹€鈹€鈹€鈹€鈺?鈹?鈼? Config 鈹€鈹€鈹€鈹€鈹€鈹€鈹€鈹€鈹€鈹€鈹€鈹€鈹€鈹€鈹€鈹€鈹€鈹€鈹€鈹€鈹€鈹€鈹€鈹€鈹€鈹€鈹€鈹€鈹€鈹€鈹€鈹€鈹€鈹€鈹€鈹€鈹€鈹€鈹€鈹€鈹€鈹€鈹€鈹€鈹€鈹€鈹€鈹€鈹€鈹€鈹€鈺?鈹?                                                           鈹?鈹? Config invalid; doctor will run with best-effort config.  鈹?鈹?                                                           鈹?鈹溾攢鈹€鈹€鈹€鈹€鈹€鈹€鈹€鈹€鈹€鈹€鈹€鈹€鈹€鈹€鈹€鈹€鈹€鈹€鈹€鈹€鈹€鈹€鈹€鈹€鈹€鈹€鈹€鈹€鈹€鈹€鈹€鈹€鈹€鈹€鈹€鈹€鈹€鈹€鈹€鈹€鈹€鈹€鈹€鈹€鈹€鈹€鈹€鈹€鈹€鈹€鈹€鈹€鈹€鈹€鈹€鈹€鈹€鈹€鈹€鈺?鈹?鈼? Unknown config keys 鈹€鈺?鈹?                      鈹?鈹? - skills.telegram    鈹?鈹?                      鈹?鈹溾攢鈹€鈹€鈹€鈹€鈹€鈹€鈹€鈹€鈹€鈹€鈹€鈹€鈹€鈹€鈹€鈹€鈹€鈹€鈹€鈹€鈹€鈹€鈺?鈹?鈼? Doctor 鈹€鈹€鈹€鈹€鈹€鈹€鈹€鈹€鈹€鈹€鈹€鈹€鈹€鈹€鈹€鈹€鈹€鈹€鈹€鈹€鈹€鈹€鈹€鈹€鈹€鈹€鈹€鈹€鈹€鈹€鈹€鈹€鈹€鈹€鈹€鈹€鈹€鈹€鈹€鈹€鈹€鈹€鈹€鈹€鈺?鈹?                                                    鈹?鈹? Run "openclaw doctor --fix" to remove these keys.  鈹?鈹?                                                    鈹?鈹溾攢鈹€鈹€鈹€鈹€鈹€鈹€鈹€鈹€鈹€鈹€鈹€鈹€鈹€鈹€鈹€鈹€鈹€鈹€鈹€鈹€鈹€鈹€鈹€鈹€鈹€鈹€鈹€鈹€鈹€鈹€鈹€鈹€鈹€鈹€鈹€鈹€鈹€鈹€鈹€鈹€鈹€鈹€鈹€鈹€鈹€鈹€鈹€鈹€鈹€鈹€鈹€鈹€鈺?鈹?鈼? Config 鈹€鈹€鈹€鈹€鈹€鈹€鈹€鈹€鈹€鈹€鈹€鈹€鈹€鈹€鈹€鈹€鈹€鈹€鈹€鈹€鈹€鈹€鈹€鈹€鈹€鈹€鈹€鈹€鈹€鈹€鈹€鈹€鈹€鈹€鈹€鈹€鈹€鈹€鈹€鈹€鈹€鈹€鈹€鈹€鈹€鈹€鈹€鈹€鈹€鈹€鈹€鈺?鈹?                                                           鈹?鈹? Config invalid; doctor will run with best-effort config.  鈹?鈹?                                                           鈹?鈹溾攢鈹€鈹€鈹€鈹€鈹€鈹€鈹€鈹€鈹€鈹€鈹€鈹€鈹€鈹€鈹€鈹€鈹€鈹€鈹€鈹€鈹€鈹€鈹€鈹€鈹€鈹€鈹€鈹€鈹€鈹€鈹€鈹€鈹€鈹€鈹€鈹€鈹€鈹€鈹€鈹€鈹€鈹€鈹€鈹€鈹€鈹€鈹€鈹€鈹€鈹€鈹€鈹€鈹€鈹€鈹€鈹€鈹€鈹€鈹€鈺?鈹?鈼? Unknown config keys 鈹€鈺?鈹?                      鈹?鈹? - skills.telegram    鈹?鈹?                      鈹?鈹溾攢鈹€鈹€鈹€鈹€鈹€鈹€鈹€鈹€鈹€鈹€鈹€鈹€鈹€鈹€鈹€鈹€鈹€鈹€鈹€鈹€鈹€鈹€鈺?鈹?鈼? Doctor 鈹€鈹€鈹€鈹€鈹€鈹€鈹€鈹€鈹€鈹€鈹€鈹€鈹€鈹€鈹€鈹€鈹€鈹€鈹€鈹€鈹€鈹€鈹€鈹€鈹€鈹€鈹€鈹€鈹€鈹€鈹€鈹€鈹€鈹€鈹€鈹€鈹€鈹€鈹€鈹€鈹€鈹€鈹€鈹€鈺?鈹?                                                    鈹?鈹? Run "openclaw doctor --fix" to remove these keys.  鈹?鈹?                                                    鈹?鈹溾攢鈹€鈹€鈹€鈹€鈹€鈹€鈹€鈹€鈹€鈹€鈹€鈹€鈹€鈹€鈹€鈹€鈹€鈹€鈹€鈹€鈹€鈹€鈹€鈹€鈹€鈹€鈹€鈹€鈹€鈹€鈹€鈹€鈹€鈹€鈹€鈹€鈹€鈹€鈹€鈹€鈹€鈹€鈹€鈹€鈹€鈹€鈹€鈹€鈹€鈹€鈹€鈹€鈺?鈹?鈼? Config 鈹€鈹€鈹€鈹€鈹€鈹€鈹€鈹€鈹€鈹€鈹€鈹€鈹€鈹€鈹€鈹€鈹€鈹€鈹€鈹€鈹€鈹€鈹€鈹€鈹€鈹€鈹€鈹€鈹€鈹€鈹€鈹€鈹€鈹€鈹€鈹€鈹€鈹€鈹€鈹€鈹€鈹€鈹€鈹€鈹€鈹€鈹€鈹€鈹€鈹€鈹€鈺?鈹?                                                           鈹?鈹? Config invalid; doctor will run with best-effort config.  鈹?鈹?                                                           鈹?鈹溾攢鈹€鈹€鈹€鈹€鈹€鈹€鈹€鈹€鈹€鈹€鈹€鈹€鈹€鈹€鈹€鈹€鈹€鈹€鈹€鈹€鈹€鈹€鈹€鈹€鈹€鈹€鈹€鈹€鈹€鈹€鈹€鈹€鈹€鈹€鈹€鈹€鈹€鈹€鈹€鈹€鈹€鈹€鈹€鈹€鈹€鈹€鈹€鈹€鈹€鈹€鈹€鈹€鈹€鈹€鈹€鈹€鈹€鈹€鈹€鈺?鈹?鈼? Unknown config keys 鈹€鈺?鈹?                      鈹?鈹? - skills.telegram    鈹?鈹?                      鈹?鈹溾攢鈹€鈹€鈹€鈹€鈹€鈹€鈹€鈹€鈹€鈹€鈹€鈹€鈹€鈹€鈹€鈹€鈹€鈹€鈹€鈹€鈹€鈹€鈺?鈹?鈼? Doctor 鈹€鈹€鈹€鈹€鈹€鈹€鈹€鈹€鈹€鈹€鈹€鈹€鈹€鈹€鈹€鈹€鈹€鈹€鈹€鈹€鈹€鈹€鈹€鈹€鈹€鈹€鈹€鈹€鈹€鈹€鈹€鈹€鈹€鈹€鈹€鈹€鈹€鈹€鈹€鈹€鈹€鈹€鈹€鈹€鈺?鈹?                                                    鈹?鈹? Run "openclaw doctor --fix" to remove these keys.  鈹?鈹?                                                    鈹?鈹溾攢鈹€鈹€鈹€鈹€鈹€鈹€鈹€鈹€鈹€鈹€鈹€鈹€鈹€鈹€鈹€鈹€鈹€鈹€鈹€鈹€鈹€鈹€鈹€鈹€鈹€鈹€鈹€鈹€鈹€鈹€鈹€鈹€鈹€鈹€鈹€鈹€鈹€鈹€鈹€鈹€鈹€鈹€鈹€鈹€鈹€鈹€鈹€鈹€鈹€鈹€鈹€鈹€鈺?鈹?鈼? Config 鈹€鈹€鈹€鈹€鈹€鈹€鈹€鈹€鈹€鈹€鈹€鈹€鈹€鈹€鈹€鈹€鈹€鈹€鈹€鈹€鈹€鈹€鈹€鈹€鈹€鈹€鈹€鈹€鈹€鈹€鈹€鈹€鈹€鈹€鈹€鈹€鈹€鈹€鈹€鈹€鈹€鈹€鈹€鈹€鈹€鈹€鈹€鈹€鈹€鈹€鈹€鈺?鈹?                                                           鈹?鈹? Config invalid; doctor will run with best-effort config.  鈹?鈹?                                                           鈹?鈹溾攢鈹€鈹€鈹€鈹€鈹€鈹€鈹€鈹€鈹€鈹€鈹€鈹€鈹€鈹€鈹€鈹€鈹€鈹€鈹€鈹€鈹€鈹€鈹€鈹€鈹€鈹€鈹€鈹€鈹€鈹€鈹€鈹€鈹€鈹€鈹€鈹€鈹€鈹€鈹€鈹€鈹€鈹€鈹€鈹€鈹€鈹€鈹€鈹€鈹€鈹€鈹€鈹€鈹€鈹€鈹€鈹€鈹€鈹€鈹€鈺?鈹?鈼? Unknown config keys 鈹€鈺?鈹?                      鈹?鈹? - skills.telegram    鈹?鈹?                      鈹?鈹溾攢鈹€鈹€鈹€鈹€鈹€鈹€鈹€鈹€鈹€鈹€鈹€鈹€鈹€鈹€鈹€鈹€鈹€鈹€鈹€鈹€鈹€鈹€鈺?鈹?鈼? Doctor 鈹€鈹€鈹€鈹€鈹€鈹€鈹€鈹€鈹€鈹€鈹€鈹€鈹€鈹€鈹€鈹€鈹€鈹€鈹€鈹€鈹€鈹€鈹€鈹€鈹€鈹€鈹€鈹€鈹€鈹€鈹€鈹€鈹€鈹€鈹€鈹€鈹€鈹€鈹€鈹€鈹€鈹€鈹€鈹€鈺?鈹?                                                    鈹?鈹? Run "openclaw doctor --fix" to remove these keys.  鈹?鈹?                                                    鈹?鈹溾攢鈹€鈹€鈹€鈹€鈹€鈹€鈹€鈹€鈹€鈹€鈹€鈹€鈹€鈹€鈹€鈹€鈹€鈹€鈹€鈹€鈹€鈹€鈹€鈹€鈹€鈹€鈹€鈹€鈹€鈹€鈹€鈹€鈹€鈹€鈹€鈹€鈹€鈹€鈹€鈹€鈹€鈹€鈹€鈹€鈹€鈹€鈹€鈹€鈹€鈹€鈹€鈹€鈺?鈹?鈼? Config 鈹€鈹€鈹€鈹€鈹€鈹€鈹€鈹€鈹€鈹€鈹€鈹€鈹€鈹€鈹€鈹€鈹€鈹€鈹€鈹€鈹€鈹€鈹€鈹€鈹€鈹€鈹€鈹€鈹€鈹€鈹€鈹€鈹€鈹€鈹€鈹€鈹€鈹€鈹€鈹€鈹€鈹€鈹€鈹€鈹€鈹€鈹€鈹€鈹€鈹€鈹€鈺?鈹?                                                           鈹?鈹? Config invalid; doctor will run with best-effort config.  鈹?鈹?                                                           鈹?鈹溾攢鈹€鈹€鈹€鈹€鈹€鈹€鈹€鈹€鈹€鈹€鈹€鈹€鈹€鈹€鈹€鈹€鈹€鈹€鈹€鈹€鈹€鈹€鈹€鈹€鈹€鈹€鈹€鈹€鈹€鈹€鈹€鈹€鈹€鈹€鈹€鈹€鈹€鈹€鈹€鈹€鈹€鈹€鈹€鈹€鈹€鈹€鈹€鈹€鈹€鈹€鈹€鈹€鈹€鈹€鈹€鈹€鈹€鈹€鈹€鈺?鈹?鈼? Unknown config keys 鈹€鈺?鈹?                      鈹?鈹? - skills.telegram    鈹?鈹?                      鈹?鈹溾攢鈹€鈹€鈹€鈹€鈹€鈹€鈹€鈹€鈹€鈹€鈹€鈹€鈹€鈹€鈹€鈹€鈹€鈹€鈹€鈹€鈹€鈹€鈺?鈹?鈼? Doctor 鈹€鈹€鈹€鈹€鈹€鈹€鈹€鈹€鈹€鈹€鈹€鈹€鈹€鈹€鈹€鈹€鈹€鈹€鈹€鈹€鈹€鈹€鈹€鈹€鈹€鈹€鈹€鈹€鈹€鈹€鈹€鈹€鈹€鈹€鈹€鈹€鈹€鈹€鈹€鈹€鈹€鈹€鈹€鈹€鈺?鈹?                                                    鈹?鈹? Run "openclaw doctor --fix" to remove these keys.  鈹?鈹?                                                    鈹?鈹溾攢鈹€鈹€鈹€鈹€鈹€鈹€鈹€鈹€鈹€鈹€鈹€鈹€鈹€鈹€鈹€鈹€鈹€鈹€鈹€鈹€鈹€鈹€鈹€鈹€鈹€鈹€鈹€鈹€鈹€鈹€鈹€鈹€鈹€鈹€鈹€鈹€鈹€鈹€鈹€鈹€鈹€鈹€鈹€鈹€鈹€鈹€鈹€鈹€鈹€鈹€鈹€鈹€鈺?鈹?鈼? Config 鈹€鈹€鈹€鈹€鈹€鈹€鈹€鈹€鈹€鈹€鈹€鈹€鈹€鈹€鈹€鈹€鈹€鈹€鈹€鈹€鈹€鈹€鈹€鈹€鈹€鈹€鈹€鈹€鈹€鈹€鈹€鈹€鈹€鈹€鈹€鈹€鈹€鈹€鈹€鈹€鈹€鈹€鈹€鈹€鈹€鈹€鈹€鈹€鈹€鈹€鈹€鈺?鈹?                                                           鈹?鈹? Config invalid; doctor will run with best-effort config.  鈹?鈹?                                                           鈹?鈹溾攢鈹€鈹€鈹€鈹€鈹€鈹€鈹€鈹€鈹€鈹€鈹€鈹€鈹€鈹€鈹€鈹€鈹€鈹€鈹€鈹€鈹€鈹€鈹€鈹€鈹€鈹€鈹€鈹€鈹€鈹€鈹€鈹€鈹€鈹€鈹€鈹€鈹€鈹€鈹€鈹€鈹€鈹€鈹€鈹€鈹€鈹€鈹€鈹€鈹€鈹€鈹€鈹€鈹€鈹€鈹€鈹€鈹€鈹€鈹€鈺?鈹?鈼? Unknown config keys 鈹€鈺?鈹?                      鈹?鈹? - skills.telegram    鈹?鈹?                      鈹?鈹溾攢鈹€鈹€鈹€鈹€鈹€鈹€鈹€鈹€鈹€鈹€鈹€鈹€鈹€鈹€鈹€鈹€鈹€鈹€鈹€鈹€鈹€鈹€鈺?鈹?鈼? Doctor 鈹€鈹€鈹€鈹€鈹€鈹€鈹€鈹€鈹€鈹€鈹€鈹€鈹€鈹€鈹€鈹€鈹€鈹€鈹€鈹€鈹€鈹€鈹€鈹€鈹€鈹€鈹€鈹€鈹€鈹€鈹€鈹€鈹€鈹€鈹€鈹€鈹€鈹€鈹€鈹€鈹€鈹€鈹€鈹€鈺?鈹?                                                    鈹?鈹? Run "openclaw doctor --fix" to remove these keys.  鈹?鈹?                                                    鈹?鈹溾攢鈹€鈹€鈹€鈹€鈹€鈹€鈹€鈹€鈹€鈹€鈹€鈹€鈹€鈹€鈹€鈹€鈹€鈹€鈹€鈹€鈹€鈹€鈹€鈹€鈹€鈹€鈹€鈹€鈹€鈹€鈹€鈹€鈹€鈹€鈹€鈹€鈹€鈹€鈹€鈹€鈹€鈹€鈹€鈹€鈹€鈹€鈹€鈹€鈹€鈹€鈹€鈹€鈺?
+
+Run: openclaw doctor --fix
+Invalid config at /home/node/.openclaw/openclaw.json:\n- skil
+ls: Unrecognized key: "telegram"
+Config invalid
+File: ~/.openclaw/openclaw.json
+Problem:
+  - skills: Unrecognized key: "telegram"
+
+Run: openclaw doctor --fix
+Invalid config at /home/node/.openclaw/openclaw.json:\n- skil
+ls: Unrecognized key: "telegram"
+Config invalid
+File: ~/.openclaw/openclaw.json
+Problem:
+  - skills: Unrecognized key: "telegram"
+
+Run: openclaw doctor --fix
+Invalid config at /home/node/.openclaw/openclaw.json:\n- skil
+ls: Unrecognized key: "telegram"
+Config invalid
+File: ~/.openclaw/openclaw.json
+Problem:
+  - skills: Unrecognized key: "telegram"
+
+Run: openclaw doctor --fix
+Invalid config at /home/node/.openclaw/openclaw.json:\n- skil
+ls: Unrecognized key: "telegram"
+Config invalid
+File: ~/.openclaw/openclaw.json
+Problem:
+  - skills: Unrecognized key: "telegram"
+
+Run: openclaw doctor --fix
+Invalid config at /home/node/.openclaw/openclaw.json:\n- skil
+ls: Unrecognized key: "telegram"
+Config invalid
+File: ~/.openclaw/openclaw.json
+Problem:
+  - skills: Unrecognized key: "telegram"
+
+Run: openclaw doctor --fix
+Invalid config at /home/node/.openclaw/openclaw.json:\n- skil
+ls: Unrecognized key: "telegram"
+Config invalid
+File: ~/.openclaw/openclaw.json
+Problem:
+  - skills: Unrecognized key: "telegram"
+
+Run: openclaw doctor --fix
+Invalid config at /home/node/.openclaw/openclaw.json:\n- skil
+ls: Unrecognized key: "telegram"
+Config invalid
+File: ~/.openclaw/openclaw.json
+Problem:
+  - skills: Unrecognized key: "telegram"
+
+Run: openclaw doctor --fix
+Invalid config at /home/node/.openclaw/openclaw.json:\n- skil
+ls: Unrecognized key: "telegram"
+Config invalid
+File: ~/.openclaw/openclaw.json
+Problem:
+  - skills: Unrecognized key: "telegram"
+
+Run: openclaw doctor --fix
+Invalid config at /home/node/.openclaw/openclaw.json:\n- skil
+ls: Unrecognized key: "telegram"
+Config invalid
+File: ~/.openclaw/openclaw.json
+Problem:
+  - skills: Unrecognized key: "telegram"
+
+Run: openclaw doctor --fix

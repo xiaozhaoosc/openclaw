@@ -1,0 +1,23 @@
+{
+  "eee0aaa5-8e91-461a-9496-ff907b0af6d1": {
+    "requestId": "eee0aaa5-8e91-461a-9496-ff907b0af6d1",
+    "deviceId": "3d2ce1fc40e926c92ba0300242bc42c99c2b19d3e81a4eabc5ff9596d714fb14",
+    "publicKey": "N3krO-2qQWciqEZex9n-UVCE_NDp6TMMa0t3JGspB7s",
+    "platform": "Win32",
+    "clientId": "openclaw-control-ui",
+    "clientMode": "webchat",
+    "role": "operator",
+    "roles": [
+      "operator"
+    ],
+    "scopes": [
+      "operator.admin",
+      "operator.approvals",
+      "operator.pairing"
+    ],
+    "remoteIp": "172.20.0.1",
+    "silent": false,
+    "isRepair": false,
+    "ts": 1769861593124
+  }
+}

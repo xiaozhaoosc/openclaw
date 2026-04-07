@@ -1,0 +1,61 @@
+{
+  "messages": {
+    "ackReactionScope": "group-mentions"
+  },
+  "channels": {
+    "telegram": {
+      "enabled": true,
+      "botToken": "713946208:AAGS2h1IU_xhRxCmvX5DUr8RVjq8Gd3C77g"
+    }
+  },
+  "agents": {
+    "defaults": {
+      "maxConcurrent": 4,
+      "subagents": {
+        "maxConcurrent": 8
+      },
+      "contextPruning": {
+        "mode": "cache-ttl",
+        "ttl": "1h"
+      },
+      "heartbeat": {
+        "every": "30m"
+      },
+      "compaction": {
+        "mode": "safeguard"
+      },
+      "workspace": "/home/node/.openclaw/workspace"
+    }
+  },
+  "gateway": {
+    "mode": "local",
+    "auth": {
+      "mode": "token",
+      "token": "ab62c72f1fc4e141d8d9fec097cf951ce56aff199f6dc860"
+    },
+    "port": 18789,
+    "bind": "loopback"
+  },
+  "skills": {
+    "install": {
+      "nodeManager": "npm"
+    }
+  },
+  "meta": {
+    "lastTouchedVersion": "2026.1.29",
+    "lastTouchedAt": "2026-01-31T11:25:38.737Z"
+  },
+  "plugins": {
+    "entries": {
+      "telegram": {
+        "enabled": true
+      }
+    }
+  },
+  "wizard": {
+    "lastRunAt": "2026-01-31T11:25:38.726Z",
+    "lastRunVersion": "2026.1.29",
+    "lastRunCommand": "doctor",
+    "lastRunMode": "local"
+  }
+}

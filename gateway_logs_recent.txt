@@ -1,0 +1,19 @@
+﻿[90m2026-01-31T12:52:20.154Z[39m [35m[canvas][39m [36mhost mounted at http://0.0.0.0:18789/__openclaw__/canvas/ (root /home/node/.openclaw/canvas)[39m
+[90m2026-01-31T12:52:20.232Z[39m [36m[heartbeat][39m [36mstarted[39m
+[90m2026-01-31T12:52:20.240Z[39m [36m[gateway][39m [36magent model: zhipu/glm-4.7-flash[39m
+[90m2026-01-31T12:52:20.244Z[39m [36m[gateway][39m [36mlistening on ws://0.0.0.0:18789 (PID 7)[39m
+[90m2026-01-31T12:52:20.250Z[39m [36m[gateway][39m [36mlog file: /tmp/openclaw/openclaw-2026-01-31.log[39m
+[90m2026-01-31T12:52:20.278Z[39m [35m[browser/service][39m [36mBrowser control service ready (profiles=2)[39m
+[90m2026-01-31T12:52:21.407Z[39m [36m[ws][39m [36mwebchat connected conn=37f7ffe9-ef1b-48dc-b073-3d181356e514 remote=172.20.0.1 client=openclaw-control-ui webchat vdev[39m
+[90m2026-01-31T12:52:22.469Z[39m [36m[ws][39m [36m鈬?res 鉁?health 1017ms conn=37f7ffe9鈥514 id=53e95323鈥4ec[39m
+[90m2026-01-31T12:52:24.304Z[39m [34m[telegram][39m [36m[default] starting provider (@kenZh_Bot)[39m
+[90m2026-01-31T12:52:24.313Z[39m [34m[telegram][39m [36mautoSelectFamily=false (default-node22)[39m
+[90m2026-01-31T12:59:54.080Z[39m [36m[ws][39m [36mwebchat connected conn=e772ba7a-ccf7-4168-80f2-4b4587631561 remote=172.20.0.1 client=openclaw-control-ui webchat vdev[39m
+[90m2026-01-31T12:59:54.092Z[39m [36m[ws][39m [36mwebchat connected conn=44899a11-a99c-4e03-a335-f70c8e00debc remote=172.20.0.1 client=openclaw-control-ui webchat vdev[39m
+[90m2026-01-31T13:01:03.354Z[39m [36m[ws][39m [36mwebchat disconnected code=1005 reason=n/a conn=e772ba7a-ccf7-4168-80f2-4b4587631561[39m
+[90m2026-01-31T13:01:03.365Z[39m [36m[ws][39m [36mwebchat connected conn=47bb641e-8399-4662-a4fd-d1d7d2cb01ff remote=172.20.0.1 client=openclaw-control-ui webchat vdev[39m
+[90m2026-01-31T13:01:08.108Z[39m [36m[ws][39m [36mwebchat disconnected code=1005 reason=n/a conn=47bb641e-8399-4662-a4fd-d1d7d2cb01ff[39m
+[90m2026-01-31T13:01:08.118Z[39m [36m[ws][39m [36mwebchat connected conn=575816a7-9da5-4b3f-b099-5c3b3c16e714 remote=172.20.0.1 client=openclaw-control-ui webchat vdev[39m
+[90m2026-01-31T13:01:23.010Z[39m [36m[ws][39m [36m鈬?res 鉁?channels.status 2802ms conn=575816a7鈥714 id=b94782cb鈥0ab[39m
+[90m2026-01-31T13:02:07.125Z[39m [36m[ws][39m [36mwebchat disconnected code=1001 reason=n/a conn=575816a7-9da5-4b3f-b099-5c3b3c16e714[39m
+[90m2026-01-31T13:02:07.133Z[39m [36m[ws][39m [36mwebchat connected conn=edd0a4f7-40bb-4fb0-9e59-7f101d112894 remote=172.20.0.1 client=openclaw-control-ui webchat vdev[39m
