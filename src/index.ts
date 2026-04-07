@@ -3,6 +3,22 @@ import process from "node:process";
 import { fileURLToPath } from "node:url";
 
 import { getReplyFromConfig } from "./auto-reply/reply.js";
+
+// [DEBUG] Inject fetch logging to diagnose network failures
+const originalFetch = globalThis.fetch;
+globalThis.fetch = async (input: string | URL | Request, init?: RequestInit) => {
+  const url = String(input);
+  try {
+    console.log(`[debug-fetch] >> Req: ${url}`);
+    const res = await originalFetch(input, init);
+    console.log(`[debug-fetch] << Res: ${url} Status: ${res.status}`);
+    return res;
+  } catch (err) {
+    console.error(`[debug-fetch] !! Err: ${url} ${err}`);
+    throw err;
+  }
+};
+
 import { applyTemplate } from "./auto-reply/templating.js";
 import { monitorWebChannel } from "./channel-web.js";
 import { createDefaultDeps } from "./cli/deps.js";
